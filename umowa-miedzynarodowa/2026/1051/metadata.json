@@ -2,10 +2,10 @@
  "record_type": "act-metadata",
  "jurisdiction": "PL",
  "source": "https://eli.gov.pl/api/acts/DU/2026/1051",
- "source_sha256": "30bf0d239c7b61ef4ddcb36f328fdcbea2d613ae1fd7ea04989848a97493634b",
+ "source_sha256": "9b28beb15e2e820aed0b9e65b1f9a58eb09b70116eb536532e4f4f359ae1063e",
  "in_force": "1945-07-22",
  "in_force_basis": "entryIntoForce of the official ELI metadata (dzień wejścia w życie)",
- "text_status": "metadata only: text only as PDF; the official text is linked (links), not transcribed here yet",
+ "text_status": "metadata only: amended, no unified text; the official text is linked (links), not transcribed here yet",
  "links": {
   "metadata": "https://eli.gov.pl/api/acts/DU/2026/1051",
   "pdf-O": "https://eli.gov.pl/api/acts/DU/2026/1051/text/O/D20261051.pdf",
@@ -26,7 +26,7 @@
   "announcementDate": "1944-07-22",
   "promulgation": "2026-08-05",
   "entryIntoForce": "1945-07-22",
-  "changeDate": "2026-10-26T10:02:14",
+  "changeDate": "2026-12-17T00:00:00",
   "releasedBy": [],
   "authorizedBody": [],
   "obligated": [],
@@ -39,7 +39,14 @@
   ],
   "directives": [],
   "prints": [],
-  "references": {},
+  "references": {
+   "Akty zmieniające": [
+    {
+     "id": "DU/2026/1720",
+     "date": "2026-12-07"
+    }
+   ]
+  },
   "textHTML": false,
   "textPDF": true,
   "texts": [
