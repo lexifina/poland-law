@@ -2,10 +2,10 @@
  "record_type": "act-metadata",
  "jurisdiction": "PL",
  "source": "https://eli.gov.pl/api/acts/DU/2026/995",
- "source_sha256": "ef200f2a695e06e6b20c726c580bc1ea549b9b7b0031c7b10f577dc676d1e754",
+ "source_sha256": "f75cbcfb16ab0a9b442b5e80cf24a622992d9951d96c05ef29a82d506e17ce4d",
  "in_force": "1987-12-29",
  "in_force_basis": "entryIntoForce of the official ELI metadata (dzień wejścia w życie)",
- "text_status": "metadata only: text only as PDF; the official text is linked (links), not transcribed here yet",
+ "text_status": "metadata only: amended, no unified text; the official text is linked (links), not transcribed here yet",
  "links": {
   "metadata": "https://eli.gov.pl/api/acts/DU/2026/995",
   "pdf-O": "https://eli.gov.pl/api/acts/DU/2026/995/text/O/D20260995.pdf",
@@ -26,7 +26,7 @@
   "announcementDate": "2026-02-04",
   "promulgation": "2026-07-24",
   "entryIntoForce": "1987-12-29",
-  "changeDate": "2026-10-26T10:02:14",
+  "changeDate": "2026-12-17T00:00:00",
   "releasedBy": [],
   "authorizedBody": [],
   "obligated": [],
@@ -39,7 +39,14 @@
   ],
   "directives": [],
   "prints": [],
-  "references": {},
+  "references": {
+   "Akty zmieniające": [
+    {
+     "id": "DU/2026/1718",
+     "date": "2026-12-07"
+    }
+   ]
+  },
   "textHTML": false,
   "textPDF": true,
   "texts": [
