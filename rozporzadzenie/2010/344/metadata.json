@@ -2,10 +2,10 @@
  "record_type": "act-metadata",
  "jurisdiction": "PL",
  "source": "https://eli.gov.pl/api/acts/DU/2010/344",
- "source_sha256": "1bccbc4bd4a97af2a743be7c54c81be436f7867a1531052720938371fbfda212",
+ "source_sha256": "aef49002c7c05ed6bfb5dddd4a9120654b8f545fb33cf0d5fb24a2c9b1374d75",
  "in_force": "2010-06-30",
  "in_force_basis": "entryIntoForce of the official ELI metadata (dzień wejścia w życie)",
- "text_status": "metadata only: text only as PDF; the official text is linked (links), not transcribed here yet",
+ "text_status": "metadata only: text only as PDF (newest unified text); the official text is linked (links), not transcribed here yet",
  "links": {
   "metadata": "https://eli.gov.pl/api/acts/DU/2010/344",
   "pdf-O": "https://eli.gov.pl/api/acts/DU/2010/344/text/O/D20100344.pdf",
@@ -21,13 +21,13 @@
   "displayAddress": "Dz.U. 2010 nr 56 poz. 344",
   "title": "Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 15 lutego 2010 r. w sprawie wymagań i sposobu postępowania przy utrzymywaniu gatunków zwierząt gospodarskich, dla których normy ochrony zostały określone w przepisach Unii Europejskiej",
   "type": "Rozporządzenie",
-  "status": "obowiązujący",
+  "status": "akt posiada tekst jednolity",
   "inForce": "IN_FORCE",
   "announcementDate": "2010-02-15",
   "promulgation": "2010-04-08",
   "entryIntoForce": "2010-06-30",
   "validFrom": "2010-06-30",
-  "changeDate": "2024-12-23T00:00:00",
+  "changeDate": "2026-12-08T10:07:45",
   "releasedBy": [
    "MIN. ROLNICTWA I ROZWOJU WSI"
   ],
@@ -35,13 +35,13 @@
   "obligated": [],
   "previousTitle": [],
   "keywords": [
-   "ochrona",
-   "zwierzęta",
    "zwierzęta hodowlane",
    "ochrona zwierząt",
    "hodowla"
   ],
-  "keywordsNames": [],
+  "keywordsNames": [
+   "Unia Europejska"
+  ],
   "directives": [
    {
     "address": "31998L0058",
@@ -105,6 +105,11 @@
     {
      "id": "DU/2010/1157",
      "date": "2010-09-20"
+    }
+   ],
+   "Inf. o tekście jednolitym": [
+    {
+     "id": "DU/2026/1634"
     }
    ],
    "Podstawa prawna": [
