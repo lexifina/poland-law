@@ -2,7 +2,7 @@
  "record_type": "act-metadata",
  "jurisdiction": "PL",
  "source": "https://eli.gov.pl/api/acts/DU/2019/1610",
- "source_sha256": "f3b3af4bab5ead1844cd04cdc62580fefdd1eb0e643ef9bbef7334372bd3f0ca",
+ "source_sha256": "d404da0fb986fc2fb42bf03c6caf5043d70f3ee7838ed8c2777da841d71f3b9f",
  "in_force": "2019-08-26",
  "in_force_basis": "promulgation day of the official ELI metadata (the API gives no entry-into-force day for this act)",
  "text_status": "metadata only: unified-text announcement (its text is the consolidated act); the official text is linked (links), not transcribed here yet",
@@ -24,11 +24,12 @@
   "displayAddress": "Dz.U. 2019 poz. 1610",
   "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 sierpnia 2019 r. w sprawie ogłoszenia jednolitego tekstu ustawy o recyklingu pojazdów wycofanych z eksploatacji",
   "type": "Obwieszczenie",
-  "status": "obowiązujący",
-  "inForce": "IN_FORCE",
+  "status": "wygaśnięcie aktu",
+  "inForce": "NOT_IN_FORCE",
   "announcementDate": "2019-08-01",
   "promulgation": "2019-08-26",
-  "changeDate": "2024-03-14T19:50:59",
+  "expirationDate": "2020-11-20",
+  "changeDate": "2026-12-31T10:07:30",
   "releasedBy": [
    "MARSZAŁEK SEJMU"
   ],
@@ -60,16 +61,6 @@
   ],
   "prints": [],
   "references": {
-   "Nowelizacje po tekście jednolitym": [
-    {
-     "id": "DU/2020/284",
-     "date": "2020-01-23"
-    },
-    {
-     "id": "DU/2020/1517",
-     "date": "2020-08-14"
-    }
-   ],
    "Podstawa prawna": [
     {
      "id": "DU/2000/718"
