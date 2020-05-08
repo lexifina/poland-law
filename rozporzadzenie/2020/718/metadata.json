@@ -2,7 +2,7 @@
  "record_type": "act-metadata",
  "jurisdiction": "PL",
  "source": "https://eli.gov.pl/api/acts/DU/2020/718",
- "source_sha256": "d26b58456045bd2b61a8b271cd011ff552215f4156b36b31bbbecb1d7214a3ad",
+ "source_sha256": "2e8616ac7e57660cdca2c364f20a8eb94f7c9fb29ff5868528b8b5c3f9a26f22",
  "in_force": "2020-05-08",
  "in_force_basis": "entryIntoForce of the official ELI metadata (dzień wejścia w życie)",
  "text_status": "metadata only: amended, no unified text; the official text is linked (links), not transcribed here yet",
@@ -22,12 +22,13 @@
   "displayAddress": "Dz.U. 2020 poz. 718",
   "title": "Rozporządzenie Ministra Klimatu z dnia 7 kwietnia 2020 r. w sprawie szczegółowych zasad kształtowania i kalkulacji taryf oraz rozliczeń z tytułu zaopatrzenia w ciepło",
   "type": "Rozporządzenie",
-  "status": "obowiązujący",
-  "inForce": "IN_FORCE",
+  "status": "uznany za uchylony",
+  "inForce": "NOT_IN_FORCE",
   "announcementDate": "2020-04-07",
   "promulgation": "2020-04-23",
   "entryIntoForce": "2020-05-08",
-  "changeDate": "2026-07-07T09:38:51",
+  "repealDate": "2026-12-23",
+  "changeDate": "2026-12-23T09:07:33",
   "releasedBy": [
    "MIN. KLIMATU"
   ],
@@ -96,6 +97,12 @@
     {
      "id": "DU/1997/348",
      "art": "art. 46 ust. 5 i 6"
+    }
+   ],
+   "Uchylenia wynikające z": [
+    {
+     "id": "DU/2026/1757",
+     "date": "2026-12-23"
     }
    ]
   },
