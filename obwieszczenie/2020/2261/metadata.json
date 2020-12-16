@@ -2,7 +2,7 @@
  "record_type": "act-metadata",
  "jurisdiction": "PL",
  "source": "https://eli.gov.pl/api/acts/DU/2020/2261",
- "source_sha256": "a3c9dad4ca38120b8098d4bdf7802880789cb7b2ed25cabdd372c96828139ea2",
+ "source_sha256": "eb3ef86c12a36693583f0438d8c444a7c0db34a089b531174ceee2a24e3d40e3",
  "in_force": "2020-12-16",
  "in_force_basis": "promulgation day of the official ELI metadata (the API gives no entry-into-force day for this act)",
  "text_status": "metadata only: unified-text announcement (its text is the consolidated act); the official text is linked (links), not transcribed here yet",
@@ -24,11 +24,12 @@
   "displayAddress": "Dz.U. 2020 poz. 2261",
   "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 18 listopada 2020 r. w sprawie ogłoszenia jednolitego tekstu ustawy - Prawo o stowarzyszeniach",
   "type": "Obwieszczenie",
-  "status": "obowiązujący",
-  "inForce": "IN_FORCE",
+  "status": "wygaśnięcie aktu",
+  "inForce": "NOT_IN_FORCE",
   "announcementDate": "2020-11-18",
   "promulgation": "2020-12-16",
-  "changeDate": "2026-03-25T11:10:08",
+  "expirationDate": "2026-12-23",
+  "changeDate": "2026-12-28T08:32:33",
   "releasedBy": [
    "MARSZAŁEK SEJMU"
   ],
@@ -45,12 +46,6 @@
   "directives": [],
   "prints": [],
   "references": {
-   "Nowelizacje po tekście jednolitym": [
-    {
-     "id": "DU/2026/316",
-     "date": "2026-01-23"
-    }
-   ],
    "Podstawa prawna": [
     {
      "id": "DU/2000/718"
