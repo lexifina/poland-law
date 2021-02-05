@@ -2,7 +2,7 @@
  "record_type": "act-metadata",
  "jurisdiction": "PL",
  "source": "https://eli.gov.pl/api/acts/DU/2021/251",
- "source_sha256": "fb409f3d0b4ad897f496c995ec4e37d9817689395c9fec1917d7c3e5ad1a5a31",
+ "source_sha256": "4c429c43bbfa1b51a9087ed8b1b7d286e58474493fc044d6251f25f86f3cffa7",
  "in_force": "2021-02-05",
  "in_force_basis": "promulgation day of the official ELI metadata (the API gives no entry-into-force day for this act)",
  "text_status": "metadata only: unified-text announcement (its text is the consolidated act); the official text is linked (links), not transcribed here yet",
@@ -22,11 +22,12 @@
   "displayAddress": "Dz.U. 2021 poz. 251",
   "title": "Obwieszczenie Ministra Kultury, Dziedzictwa Narodowego i Sportu z dnia 27 stycznia 2021 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Kultury i Dziedzictwa Narodowego w sprawie sposobu i trybu zaliczania bibliotek do niektórych bibliotek naukowych oraz ustalenia ich wykazu",
   "type": "Obwieszczenie",
-  "status": "obowiązujący",
-  "inForce": "IN_FORCE",
+  "status": "wygaśnięcie aktu",
+  "inForce": "NOT_IN_FORCE",
   "announcementDate": "2021-01-27",
   "promulgation": "2021-02-05",
-  "changeDate": "2026-07-22T00:00:00",
+  "expirationDate": "2026-12-18",
+  "changeDate": "2026-12-21T09:08:17",
   "releasedBy": [
    "MIN. KULTURY, DZIEDZICTWA NARODOWEGO I SPORTU"
   ],
@@ -40,16 +41,6 @@
   "directives": [],
   "prints": [],
   "references": {
-   "Nowelizacje po tekście jednolitym": [
-    {
-     "id": "DU/2026/979",
-     "date": "2026-07-17"
-    },
-    {
-     "id": "DU/2023/1620",
-     "date": "2023-07-28"
-    }
-   ],
    "Podstawa prawna": [
     {
      "id": "DU/2000/718"
