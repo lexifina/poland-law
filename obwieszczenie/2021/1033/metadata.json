@@ -2,7 +2,7 @@
  "record_type": "act-metadata",
  "jurisdiction": "PL",
  "source": "https://eli.gov.pl/api/acts/DU/2021/1033",
- "source_sha256": "82b7b4385f0d7464554c66266357f13beb9a8c37b86f36a0150c7461c120bd78",
+ "source_sha256": "2c6a8730c8154a26dfc4bf94f8088052906e8d2116cb9dba2ba5b811898fceb8",
  "in_force": "2021-06-08",
  "in_force_basis": "promulgation day of the official ELI metadata (the API gives no entry-into-force day for this act)",
  "text_status": "metadata only: unified-text announcement (its text is the consolidated act); the official text is linked (links), not transcribed here yet",
@@ -22,11 +22,12 @@
   "displayAddress": "Dz.U. 2021 poz. 1033",
   "title": "Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 27 maja 2021 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Rolnictwa i Rozwoju Wsi w sprawie kwalifikacji osób uprawnionych do zawodowego uboju oraz warunków i metod uboju i uśmiercania zwierząt",
   "type": "Obwieszczenie",
-  "status": "obowiązujący",
-  "inForce": "IN_FORCE",
+  "status": "wygaśnięcie aktu",
+  "inForce": "NOT_IN_FORCE",
   "announcementDate": "2021-05-27",
   "promulgation": "2021-06-08",
-  "changeDate": "2026-06-30T00:00:00",
+  "expirationDate": "2026-12-17",
+  "changeDate": "2026-12-21T09:14:09",
   "releasedBy": [
    "MIN. ROLNICTWA I ROZWOJU WSI"
   ],
@@ -53,12 +54,6 @@
   ],
   "prints": [],
   "references": {
-   "Nowelizacje po tekście jednolitym": [
-    {
-     "id": "DU/2026/867",
-     "date": "2026-06-25"
-    }
-   ],
    "Podstawa prawna": [
     {
      "id": "DU/2000/718"
