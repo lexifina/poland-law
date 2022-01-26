@@ -2,7 +2,7 @@
  "record_type": "act-metadata",
  "jurisdiction": "PL",
  "source": "https://eli.gov.pl/api/acts/DU/2022/183",
- "source_sha256": "1eb4e11219243ce36339be9b41f66c5a347d29dfc9520a4ef3dd618fbb901905",
+ "source_sha256": "a6c05e85aa573c2d85b54cadd46b1ad7c90bcc7d9a96f674872ccb2be2f56f2a",
  "in_force": "2022-01-26",
  "in_force_basis": "promulgation day of the official ELI metadata (the API gives no entry-into-force day for this act)",
  "text_status": "metadata only: unified-text announcement (its text is the consolidated act); the official text is linked (links), not transcribed here yet",
@@ -11,7 +11,8 @@
   "html": "https://eli.gov.pl/api/acts/DU/2022/183/text.html",
   "pdf-O": "https://eli.gov.pl/api/acts/DU/2022/183/text/O/D20220183.pdf",
   "pdf-I": "https://eli.gov.pl/api/acts/DU/2022/183/text/I/D20220183.pdf",
-  "pdf-T": "https://eli.gov.pl/api/acts/DU/2022/183/text/T/D20220183L.pdf"
+  "pdf-T": "https://eli.gov.pl/api/acts/DU/2022/183/text/T/D20220183L.pdf",
+  "pdf-U": "https://eli.gov.pl/api/acts/DU/2022/183/text/U/D20220183Lj.pdf"
  },
  "metadata": {
   "ELI": "DU/2022/183",
@@ -27,7 +28,7 @@
   "inForce": "IN_FORCE",
   "announcementDate": "2021-12-02",
   "promulgation": "2022-01-26",
-  "changeDate": "2024-03-14T12:06:40",
+  "changeDate": "2026-12-28T12:48:05",
   "releasedBy": [
    "MARSZAŁEK SEJMU"
   ],
@@ -79,6 +80,10 @@
    {
     "fileName": "D20220183L.pdf",
     "type": "T"
+   },
+   {
+    "fileName": "D20220183Lj.pdf",
+    "type": "U"
    }
   ]
  }
