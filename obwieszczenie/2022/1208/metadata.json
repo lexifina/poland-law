@@ -2,7 +2,7 @@
  "record_type": "act-metadata",
  "jurisdiction": "PL",
  "source": "https://eli.gov.pl/api/acts/DU/2022/1208",
- "source_sha256": "1d615e29990c9bbe9fc4d9227892c025802c417a7e6e9654ed10b76384da25c7",
+ "source_sha256": "6ae69af11963b9a811a8b085cae3e6c06617006f9f36b7df806fd4ab97b725c7",
  "in_force": "2022-06-07",
  "in_force_basis": "promulgation day of the official ELI metadata (the API gives no entry-into-force day for this act)",
  "text_status": "metadata only: unified-text announcement (its text is the consolidated act); the official text is linked (links), not transcribed here yet",
@@ -22,11 +22,12 @@
   "displayAddress": "Dz.U. 2022 poz. 1208",
   "title": "Obwieszczenie Ministra Sprawiedliwości z dnia 16 maja 2022 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Sprawiedliwości w sprawie limitu przyjęć na kierunki studiów dla funkcjonariuszy Służby Więziennej",
   "type": "Obwieszczenie",
-  "status": "obowiązujący",
-  "inForce": "IN_FORCE",
+  "status": "wygaśnięcie aktu",
+  "inForce": "NOT_IN_FORCE",
   "announcementDate": "2022-05-16",
   "promulgation": "2022-06-07",
-  "changeDate": "2026-03-04T00:00:00",
+  "expirationDate": "2026-12-04",
+  "changeDate": "2026-12-07T10:43:48",
   "releasedBy": [
    "MIN. SPRAWIEDLIWOŚCI"
   ],
@@ -34,6 +35,7 @@
   "obligated": [],
   "previousTitle": [],
   "keywords": [
+   "szkolnictwo wyższe",
    "studia w szkołach wyższych"
   ],
   "keywordsNames": [
@@ -42,12 +44,6 @@
   "directives": [],
   "prints": [],
   "references": {
-   "Nowelizacje po tekście jednolitym": [
-    {
-     "id": "DU/2026/263",
-     "date": "2026-02-26"
-    }
-   ],
    "Podstawa prawna": [
     {
      "id": "DU/2000/718"
