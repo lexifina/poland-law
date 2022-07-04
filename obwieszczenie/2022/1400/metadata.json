@@ -2,7 +2,7 @@
  "record_type": "act-metadata",
  "jurisdiction": "PL",
  "source": "https://eli.gov.pl/api/acts/DU/2022/1400",
- "source_sha256": "cd4b218dec523b00e531ee44a733d0c3283969e5f2490015a7df6931e1de8111",
+ "source_sha256": "ff7088bbe0b82b92827f66b8c8897c74d10cfba0cf48f1d9bbe2739e3a56786f",
  "in_force": "2022-07-04",
  "in_force_basis": "promulgation day of the official ELI metadata (the API gives no entry-into-force day for this act)",
  "text_status": "metadata only: unified-text announcement (its text is the consolidated act); the official text is linked (links), not transcribed here yet",
@@ -22,11 +22,12 @@
   "displayAddress": "Dz.U. 2022 poz. 1400",
   "title": "Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 10 czerwca 2022 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Spraw Wewnętrznych i Administracji w sprawie powołania Komisji Heraldycznej",
   "type": "Obwieszczenie",
-  "status": "obowiązujący",
-  "inForce": "IN_FORCE",
+  "status": "wygaśnięcie aktu",
+  "inForce": "NOT_IN_FORCE",
   "announcementDate": "2022-06-10",
   "promulgation": "2022-07-04",
-  "changeDate": "2024-04-11T00:00:00",
+  "expirationDate": "2026-12-21",
+  "changeDate": "2026-12-23T10:09:20",
   "releasedBy": [
    "MIN. SPRAW WEWNĘTRZNYCH I ADMINISTRACJI"
   ],
@@ -43,12 +44,6 @@
   "directives": [],
   "prints": [],
   "references": {
-   "Nowelizacje po tekście jednolitym": [
-    {
-     "id": "DU/2024/546",
-     "date": "2024-04-08"
-    }
-   ],
    "Podstawa prawna": [
     {
      "id": "DU/2000/718"
