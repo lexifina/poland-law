@@ -2,7 +2,7 @@
  "record_type": "act-metadata",
  "jurisdiction": "PL",
  "source": "https://eli.gov.pl/api/acts/DU/2022/2437",
- "source_sha256": "1b03b0a4ced1b985e26631054ed0bd2c891f05fa73ba9eb366b3fb228cfefc52",
+ "source_sha256": "fa14b92e88a14e2cfffa9748f23a6d29416851f5530be0519af0e385313b9210",
  "in_force": "2022-11-26",
  "in_force_basis": "entryIntoForce of the official ELI metadata (dzień wejścia w życie)",
  "text_status": "metadata only: amended, no unified text; the official text is linked (links), not transcribed here yet",
@@ -22,12 +22,13 @@
   "displayAddress": "Dz.U. 2022 poz. 2437",
   "title": "Rozporządzenie Ministra Klimatu i Środowiska z dnia 23 listopada 2022 r. zmieniające rozporządzenie w sprawie szczegółowych zasad kształtowania i kalkulacji taryf oraz rozliczeń z tytułu zaopatrzenia w ciepło",
   "type": "Rozporządzenie",
-  "status": "obowiązujący",
-  "inForce": "IN_FORCE",
+  "status": "uznany za uchylony",
+  "inForce": "NOT_IN_FORCE",
   "announcementDate": "2022-11-23",
   "promulgation": "2022-11-25",
   "entryIntoForce": "2022-11-26",
-  "changeDate": "2025-09-16T00:00:00",
+  "repealDate": "2026-12-23",
+  "changeDate": "2026-12-23T09:07:33",
   "releasedBy": [
    "MIN. KLIMATU I ŚRODOWISKA"
   ],
@@ -65,6 +66,12 @@
     {
      "id": "DU/1997/348",
      "art": "art. 46 ust. 5 i 6"
+    }
+   ],
+   "Uchylenia wynikające z": [
+    {
+     "id": "DU/2026/1757",
+     "date": "2026-12-23"
     }
    ]
   },
