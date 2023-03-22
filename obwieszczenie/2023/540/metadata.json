@@ -2,7 +2,7 @@
  "record_type": "act-metadata",
  "jurisdiction": "PL",
  "source": "https://eli.gov.pl/api/acts/DU/2023/540",
- "source_sha256": "5a4ea74a2606ff68ad6f8c2e6cd406fb47e4cf1f7e14627e7d514bfedf7de5ec",
+ "source_sha256": "8b70b657943a163967e02a257d15e72938c742197c640b48b4b8566c4d699778",
  "in_force": "2023-03-22",
  "in_force_basis": "promulgation day of the official ELI metadata (the API gives no entry-into-force day for this act)",
  "text_status": "metadata only: unified-text announcement (its text is the consolidated act); the official text is linked (links), not transcribed here yet",
@@ -22,11 +22,12 @@
   "displayAddress": "Dz.U. 2023 poz. 540",
   "title": "Obwieszczenie Ministra Sprawiedliwości z dnia 20 lutego 2023 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Sprawiedliwości w sprawie sposobu wnoszenia pism procesowych za pośrednictwem systemu teleinformatycznego obsługującego postępowanie sądowe",
   "type": "Obwieszczenie",
-  "status": "obowiązujący",
-  "inForce": "IN_FORCE",
+  "status": "wygaśnięcie aktu",
+  "inForce": "NOT_IN_FORCE",
   "announcementDate": "2023-02-20",
   "promulgation": "2023-03-22",
-  "changeDate": "2025-08-08T00:00:00",
+  "expirationDate": "2026-12-13",
+  "changeDate": "2026-12-15T09:17:57",
   "releasedBy": [
    "MIN. SPRAWIEDLIWOŚCI"
   ],
@@ -40,12 +41,6 @@
   "directives": [],
   "prints": [],
   "references": {
-   "Nowelizacje po tekście jednolitym": [
-    {
-     "id": "DU/2025/1092",
-     "date": "2025-08-07"
-    }
-   ],
    "Podstawa prawna": [
     {
      "id": "DU/2000/718"
