@@ -2,7 +2,7 @@
  "record_type": "act-metadata",
  "jurisdiction": "PL",
  "source": "https://eli.gov.pl/api/acts/DU/2023/1992",
- "source_sha256": "14e4da60c6b10f3e4706b65f582c784d6bfc8d1dbe8d42c5791836457e7c54ff",
+ "source_sha256": "316a96e20c20e6dae4886194844c3239a571008c06cd2af8b6c3a6ebc29bd028",
  "in_force": "2023-09-25",
  "in_force_basis": "promulgation day of the official ELI metadata (the API gives no entry-into-force day for this act)",
  "text_status": "metadata only: unified-text announcement (its text is the consolidated act); the official text is linked (links), not transcribed here yet",
@@ -24,11 +24,12 @@
   "displayAddress": "Dz.U. 2023 poz. 1992",
   "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 sierpnia 2023 r. w sprawie ogłoszenia jednolitego tekstu ustawy o Państwowej Inspekcji Ochrony Roślin i Nasiennictwa",
   "type": "Obwieszczenie",
-  "status": "obowiązujący",
-  "inForce": "IN_FORCE",
+  "status": "wygaśnięcie aktu",
+  "inForce": "NOT_IN_FORCE",
   "announcementDate": "2023-08-17",
   "promulgation": "2023-09-25",
-  "changeDate": "2026-01-30T09:08:21",
+  "expirationDate": "2026-12-23",
+  "changeDate": "2026-12-28T08:11:05",
   "releasedBy": [
    "MARSZAŁEK SEJMU"
   ],
@@ -78,12 +79,6 @@
   ],
   "prints": [],
   "references": {
-   "Nowelizacje po tekście jednolitym": [
-    {
-     "id": "DU/2025/1709",
-     "date": "2025-11-07"
-    }
-   ],
    "Podstawa prawna": [
     {
      "id": "DU/2000/718"
