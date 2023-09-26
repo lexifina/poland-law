@@ -2,7 +2,7 @@
  "record_type": "act-metadata",
  "jurisdiction": "PL",
  "source": "https://eli.gov.pl/api/acts/DU/2023/2004",
- "source_sha256": "2c6a9090b613a7abbe8d5a9ea2716078f19a2f52491852598a41bff5e01da385",
+ "source_sha256": "69e909ae031d2fd87857e25e7a0929c8af5c8cb8057071735e085ab0bd73cc35",
  "in_force": "2023-09-26",
  "in_force_basis": "promulgation day of the official ELI metadata (the API gives no entry-into-force day for this act)",
  "text_status": "metadata only: unified-text announcement (its text is the consolidated act); the official text is linked (links), not transcribed here yet",
@@ -22,11 +22,12 @@
   "displayAddress": "Dz.U. 2023 poz. 2004",
   "title": "Obwieszczenie Ministra Klimatu i Środowiska z dnia 4 września 2023 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Środowiska w sprawie nadania statutu Regionalnej Dyrekcji Ochrony Środowiska w Warszawie",
   "type": "Obwieszczenie",
-  "status": "obowiązujący",
-  "inForce": "IN_FORCE",
+  "status": "wygaśnięcie aktu",
+  "inForce": "NOT_IN_FORCE",
   "announcementDate": "2023-09-04",
   "promulgation": "2023-09-26",
-  "changeDate": "2025-09-17T00:00:00",
+  "expirationDate": "2026-12-15",
+  "changeDate": "2026-12-16T09:04:44",
   "releasedBy": [
    "MIN. KLIMATU I ŚRODOWISKA"
   ],
@@ -35,18 +36,13 @@
   "previousTitle": [],
   "keywords": [
    "ochrona środowiska",
+   "regiony",
    "statut"
   ],
   "keywordsNames": [],
   "directives": [],
   "prints": [],
   "references": {
-   "Nowelizacje po tekście jednolitym": [
-    {
-     "id": "DU/2025/1250",
-     "date": "2025-09-11"
-    }
-   ],
    "Podstawa prawna": [
     {
      "id": "DU/2000/718"
