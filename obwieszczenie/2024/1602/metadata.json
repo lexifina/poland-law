@@ -2,7 +2,7 @@
  "record_type": "act-metadata",
  "jurisdiction": "PL",
  "source": "https://eli.gov.pl/api/acts/DU/2024/1602",
- "source_sha256": "0f5122c25f8902d23b3d4cdb1108c0553497eef05ca859e4e098f0db103ece52",
+ "source_sha256": "d41f9f7d68ab4e7137396e7e29f3f05df1e2a317d79330fd5064d4f7c3bbcaf9",
  "in_force": "2024-10-30",
  "in_force_basis": "promulgation day of the official ELI metadata (the API gives no entry-into-force day for this act)",
  "text_status": "metadata only: unified-text announcement (its text is the consolidated act); the official text is linked (links), not transcribed here yet",
@@ -26,7 +26,8 @@
   "inForce": "IN_FORCE",
   "announcementDate": "2024-10-23",
   "promulgation": "2024-10-30",
-  "changeDate": "2024-10-31T11:13:09",
+  "repealDate": "2027-01-01",
+  "changeDate": "2026-12-31T10:23:39",
   "releasedBy": [
    "MIN. RODZINY, PRACY I POLITYKI SPOŁECZNEJ"
   ],
@@ -56,6 +57,12 @@
    "Tekst jednolity dla aktu": [
     {
      "id": "DU/2011/368"
+    }
+   ],
+   "Uchylenia wynikające z": [
+    {
+     "id": "DU/2026/1816",
+     "date": "2027-01-01"
     }
    ]
   },
