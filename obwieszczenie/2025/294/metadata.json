@@ -2,7 +2,7 @@
  "record_type": "act-metadata",
  "jurisdiction": "PL",
  "source": "https://eli.gov.pl/api/acts/DU/2025/294",
- "source_sha256": "78ffc253045f4f3f87868df9c627c4432a1df66f70a93b859e2ea49d420d0b13",
+ "source_sha256": "c966547a780bca8b68fcc7f8efd065d60c72d03976bc49ab6829cfabd3ff8226",
  "in_force": "2025-03-11",
  "in_force_basis": "promulgation day of the official ELI metadata (the API gives no entry-into-force day for this act)",
  "text_status": "metadata only: unified-text announcement (its text is the consolidated act); the official text is linked (links), not transcribed here yet",
@@ -10,7 +10,8 @@
   "metadata": "https://eli.gov.pl/api/acts/DU/2025/294",
   "pdf-O": "https://eli.gov.pl/api/acts/DU/2025/294/text/O/D20250294.pdf",
   "pdf-I": "https://eli.gov.pl/api/acts/DU/2025/294/text/I/D20250294.pdf",
-  "pdf-T": "https://eli.gov.pl/api/acts/DU/2025/294/text/T/D20250294L.pdf"
+  "pdf-T": "https://eli.gov.pl/api/acts/DU/2025/294/text/T/D20250294L.pdf",
+  "pdf-U": "https://eli.gov.pl/api/acts/DU/2025/294/text/U/D20250294Lj.pdf"
  },
  "metadata": {
   "ELI": "DU/2025/294",
@@ -26,7 +27,7 @@
   "inForce": "IN_FORCE",
   "announcementDate": "2025-03-06",
   "promulgation": "2025-03-11",
-  "changeDate": "2025-03-12T11:07:33",
+  "changeDate": "2026-12-28T13:14:23",
   "releasedBy": [
    "MARSZAŁEK SEJMU"
   ],
@@ -74,6 +75,10 @@
    {
     "fileName": "D20250294L.pdf",
     "type": "T"
+   },
+   {
+    "fileName": "D20250294Lj.pdf",
+    "type": "U"
    }
   ]
  }
