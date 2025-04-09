@@ -2,7 +2,7 @@
  "record_type": "act-metadata",
  "jurisdiction": "PL",
  "source": "https://eli.gov.pl/api/acts/DU/2025/469",
- "source_sha256": "fddcd779c51d9ba1520a30128d64ce4d55bafc45f965c328dea6ba882d1dc9a6",
+ "source_sha256": "5abc0242e2f9ddbf5023e9ad4de21ae1caf9fdbb0f5c50ce9ddd199c5d64e455",
  "in_force": "2025-04-09",
  "in_force_basis": "promulgation day of the official ELI metadata (the API gives no entry-into-force day for this act)",
  "text_status": "metadata only: unified-text announcement (its text is the consolidated act); the official text is linked (links), not transcribed here yet",
@@ -10,7 +10,8 @@
   "metadata": "https://eli.gov.pl/api/acts/DU/2025/469",
   "pdf-O": "https://eli.gov.pl/api/acts/DU/2025/469/text/O/D20250469.pdf",
   "pdf-I": "https://eli.gov.pl/api/acts/DU/2025/469/text/I/D20250469.pdf",
-  "pdf-T": "https://eli.gov.pl/api/acts/DU/2025/469/text/T/D20250469L.pdf"
+  "pdf-T": "https://eli.gov.pl/api/acts/DU/2025/469/text/T/D20250469L.pdf",
+  "pdf-U": "https://eli.gov.pl/api/acts/DU/2025/469/text/U/D20250469Lj.pdf"
  },
  "metadata": {
   "ELI": "DU/2025/469",
@@ -26,7 +27,7 @@
   "inForce": "IN_FORCE",
   "announcementDate": "2025-03-24",
   "promulgation": "2025-04-09",
-  "changeDate": "2025-04-14T11:10:50",
+  "changeDate": "2026-12-15T09:46:47",
   "releasedBy": [
    "MARSZAŁEK SEJMU"
   ],
@@ -73,6 +74,10 @@
    {
     "fileName": "D20250469L.pdf",
     "type": "T"
+   },
+   {
+    "fileName": "D20250469Lj.pdf",
+    "type": "U"
    }
   ]
  }
