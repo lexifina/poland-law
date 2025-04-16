@@ -2,7 +2,7 @@
  "record_type": "act-metadata",
  "jurisdiction": "PL",
  "source": "https://eli.gov.pl/api/acts/DU/2025/499",
- "source_sha256": "85b203043a5c233bb8729b72d77419c1f918c8986ec4998464d86ed256ad1c6d",
+ "source_sha256": "7530463716b39f23f80a17cc33260930f10e950f911f621b6a58854d57b47897",
  "in_force": "2025-04-16",
  "in_force_basis": "promulgation day of the official ELI metadata (the API gives no entry-into-force day for this act)",
  "text_status": "metadata only: unified-text announcement (its text is the consolidated act); the official text is linked (links), not transcribed here yet",
@@ -23,11 +23,12 @@
   "displayAddress": "Dz.U. 2025 poz. 499",
   "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 10 kwietnia 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne",
   "type": "Obwieszczenie",
-  "status": "obowiązujący",
-  "inForce": "IN_FORCE",
+  "status": "wygaśnięcie aktu",
+  "inForce": "NOT_IN_FORCE",
   "announcementDate": "2025-04-10",
   "promulgation": "2025-04-16",
-  "changeDate": "2026-11-09T10:18:19",
+  "expirationDate": "2026-12-15",
+  "changeDate": "2026-12-17T08:51:12",
   "releasedBy": [
    "MARSZAŁEK SEJMU"
   ],
@@ -42,20 +43,6 @@
   "directives": [],
   "prints": [],
   "references": {
-   "Nowelizacje po tekście jednolitym": [
-    {
-     "id": "DU/2026/177",
-     "date": "2026-01-09"
-    },
-    {
-     "id": "DU/2026/160",
-     "date": "2026-01-09"
-    },
-    {
-     "id": "DU/2026/1003",
-     "date": "2026-07-03"
-    }
-   ],
    "Podstawa prawna": [
     {
      "id": "DU/2000/718"
