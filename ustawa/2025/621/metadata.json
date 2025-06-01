@@ -2,10 +2,10 @@
  "record_type": "act-metadata",
  "jurisdiction": "PL",
  "source": "https://eli.gov.pl/api/acts/DU/2025/621",
- "source_sha256": "b9fb2e97d49adb9e6edd9a5588e96ec2ef9ec666821293ec2cc261c626cda28e",
+ "source_sha256": "435cc7306d9af90071de1e267a0508b1d7566773260dd1c7c5636e2856d894ae",
  "in_force": "2025-06-01",
  "in_force_basis": "entryIntoForce of the official ELI metadata (dzień wejścia w życie)",
- "text_status": "metadata only: text only as PDF; the official text is linked (links), not transcribed here yet",
+ "text_status": "metadata only: text only as PDF (newest unified text); the official text is linked (links), not transcribed here yet",
  "links": {
   "metadata": "https://eli.gov.pl/api/acts/DU/2025/621",
   "pdf-O": "https://eli.gov.pl/api/acts/DU/2025/621/text/O/D20250621.pdf",
@@ -23,12 +23,12 @@
   "displayAddress": "Dz.U. 2025 poz. 621",
   "title": "Ustawa z dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej",
   "type": "Ustawa",
-  "status": "obowiązujący",
+  "status": "akt posiada tekst jednolity",
   "inForce": "IN_FORCE",
   "announcementDate": "2025-03-20",
   "promulgation": "2025-05-12",
   "entryIntoForce": "2025-06-01",
-  "changeDate": "2026-08-07T00:00:00",
+  "changeDate": "2026-12-04T11:31:36",
   "releasedBy": [
    "SEJM"
   ],
@@ -217,6 +217,11 @@
     {
      "id": "DU/1990/462",
      "date": "2025-06-01"
+    }
+   ],
+   "Inf. o tekście jednolitym": [
+    {
+     "id": "DU/2026/1603"
     }
    ]
   },
