@@ -2,10 +2,10 @@
  "record_type": "act-metadata",
  "jurisdiction": "PL",
  "source": "https://eli.gov.pl/api/acts/DU/2025/620",
- "source_sha256": "9cebff7cdef4073341a204b31beabbe9868f66392f6c80936e97de199262037b",
+ "source_sha256": "b5826699b25eb944c5c77261f162eeae37aef584f9961c4e307d17881b49701d",
  "in_force": "2025-06-01",
  "in_force_basis": "entryIntoForce of the official ELI metadata (dzień wejścia w życie)",
- "text_status": "metadata only: text only as PDF; the official text is linked (links), not transcribed here yet",
+ "text_status": "metadata only: text only as PDF (newest unified text); the official text is linked (links), not transcribed here yet",
  "links": {
   "metadata": "https://eli.gov.pl/api/acts/DU/2025/620",
   "pdf-O": "https://eli.gov.pl/api/acts/DU/2025/620/text/O/D20250620.pdf",
@@ -23,12 +23,12 @@
   "displayAddress": "Dz.U. 2025 poz. 620",
   "title": "Ustawa z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia",
   "type": "Ustawa",
-  "status": "obowiązujący",
+  "status": "akt posiada tekst jednolity",
   "inForce": "IN_FORCE",
   "announcementDate": "2025-03-20",
   "promulgation": "2025-05-12",
   "entryIntoForce": "2025-06-01",
-  "changeDate": "2026-10-16T12:24:03",
+  "changeDate": "2026-12-01T09:47:53",
   "releasedBy": [
    "SEJM"
   ],
@@ -569,6 +569,11 @@
     {
      "id": "DU/1964/296",
      "date": "2025-06-01"
+    }
+   ],
+   "Inf. o tekście jednolitym": [
+    {
+     "id": "DU/2026/1575"
     }
    ]
   },
