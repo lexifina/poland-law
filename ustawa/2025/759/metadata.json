@@ -2,15 +2,16 @@
  "record_type": "act-metadata",
  "jurisdiction": "PL",
  "source": "https://eli.gov.pl/api/acts/DU/2025/759",
- "source_sha256": "2e87ff029d9e760b9f473e84fe21350830b9653966146cecfb1a81c764ee55b1",
+ "source_sha256": "3e8eff41a121981bd2753774fc13c06d61335295009078655d7c49341d4e871a",
  "in_force": "2025-06-11",
  "in_force_basis": "entryIntoForce of the official ELI metadata (dzień wejścia w życie)",
- "text_status": "metadata only: text only as PDF; the official text is linked (links), not transcribed here yet",
+ "text_status": "metadata only: amended, no unified text; the official text is linked (links), not transcribed here yet",
  "links": {
   "metadata": "https://eli.gov.pl/api/acts/DU/2025/759",
   "pdf-O": "https://eli.gov.pl/api/acts/DU/2025/759/text/O/D20250759.pdf",
   "pdf-I": "https://eli.gov.pl/api/acts/DU/2025/759/text/I/D20250759.pdf",
-  "pdf-T": "https://eli.gov.pl/api/acts/DU/2025/759/text/T/D20250759L.pdf"
+  "pdf-T": "https://eli.gov.pl/api/acts/DU/2025/759/text/T/D20250759L.pdf",
+  "pdf-U": "https://eli.gov.pl/api/acts/DU/2025/759/text/U/D20250759Lj.pdf"
  },
  "metadata": {
   "ELI": "DU/2025/759",
@@ -27,7 +28,7 @@
   "announcementDate": "2025-05-21",
   "promulgation": "2025-06-10",
   "entryIntoForce": "2025-06-11",
-  "changeDate": "2026-10-19T11:19:32",
+  "changeDate": "2026-12-01T10:44:22",
   "releasedBy": [
    "SEJM"
   ],
@@ -122,6 +123,10 @@
    {
     "fileName": "D20250759L.pdf",
     "type": "T"
+   },
+   {
+    "fileName": "D20250759Lj.pdf",
+    "type": "U"
    }
   ]
  }
