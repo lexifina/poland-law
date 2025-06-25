@@ -2,7 +2,7 @@
  "record_type": "act-metadata",
  "jurisdiction": "PL",
  "source": "https://eli.gov.pl/api/acts/DU/2025/825",
- "source_sha256": "cc528185841e86ae568ceaf3cf9938d9a36960d7fb6709c3ffa3d42ac94955e1",
+ "source_sha256": "d7e695e6d398c6f2bfb614ffb717e98a206a0f85db5237e1d6ff72aeb60a10a4",
  "in_force": "2025-06-25",
  "in_force_basis": "promulgation day of the official ELI metadata (the API gives no entry-into-force day for this act)",
  "text_status": "metadata only: unified-text announcement (its text is the consolidated act); the official text is linked (links), not transcribed here yet",
@@ -23,11 +23,12 @@
   "displayAddress": "Dz.U. 2025 poz. 825",
   "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 11 czerwca 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o obronie Ojczyzny",
   "type": "Obwieszczenie",
-  "status": "obowiązujący",
-  "inForce": "IN_FORCE",
+  "status": "wygaśnięcie aktu",
+  "inForce": "NOT_IN_FORCE",
   "announcementDate": "2025-06-11",
   "promulgation": "2025-06-25",
-  "changeDate": "2026-09-16T09:27:28",
+  "expirationDate": "2026-12-17",
+  "changeDate": "2026-12-21T09:05:15",
   "releasedBy": [
    "MARSZAŁEK SEJMU"
   ],
@@ -41,28 +42,6 @@
   "directives": [],
   "prints": [],
   "references": {
-   "Nowelizacje po tekście jednolitym": [
-    {
-     "id": "DU/2026/815",
-     "date": "2026-05-29"
-    },
-    {
-     "id": "DU/2026/635",
-     "date": "2026-04-17"
-    },
-    {
-     "id": "DU/2026/426",
-     "date": "2026-02-27"
-    },
-    {
-     "id": "DU/2025/1080",
-     "date": "2025-07-25"
-    },
-    {
-     "id": "DU/2025/1014",
-     "date": "2025-06-25"
-    }
-   ],
    "Podstawa prawna": [
     {
      "id": "DU/2000/718"
