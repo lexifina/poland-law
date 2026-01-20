@@ -2,7 +2,7 @@
  "record_type": "act-metadata",
  "jurisdiction": "PL",
  "source": "https://eli.gov.pl/api/acts/DU/2026/60",
- "source_sha256": "60741aa68f321439dbebe106da6a1927db01d12289656e342899b57860096725",
+ "source_sha256": "8f00983cbdc7cbd87cb1c1aae4dc43d18b7016849853fc5fb9c8285c11c971b6",
  "in_force": "2026-01-20",
  "in_force_basis": "promulgation day of the official ELI metadata (the API gives no entry-into-force day for this act)",
  "text_status": "metadata only: unified-text announcement (its text is the consolidated act); the official text is linked (links), not transcribed here yet",
@@ -23,11 +23,12 @@
   "displayAddress": "Dz.U. 2026 poz. 60",
   "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 5 grudnia 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi",
   "type": "Obwieszczenie",
-  "status": "obowiązujący",
-  "inForce": "IN_FORCE",
+  "status": "wygaśnięcie aktu",
+  "inForce": "NOT_IN_FORCE",
   "announcementDate": "2025-12-05",
   "promulgation": "2026-01-20",
-  "changeDate": "2026-10-26T10:02:14",
+  "expirationDate": "2026-12-10",
+  "changeDate": "2026-12-14T11:01:57",
   "releasedBy": [
    "MARSZAŁEK SEJMU"
   ],
@@ -159,24 +160,6 @@
   ],
   "prints": [],
   "references": {
-   "Nowelizacje po tekście jednolitym": [
-    {
-     "id": "DU/2026/846",
-     "date": "2026-05-29"
-    },
-    {
-     "id": "DU/2026/644",
-     "date": "2026-04-17"
-    },
-    {
-     "id": "DU/2026/484",
-     "date": "2026-02-27"
-    },
-    {
-     "id": "DU/2026/1206",
-     "date": "2026-07-31"
-    }
-   ],
    "Podstawa prawna": [
     {
      "id": "DU/2000/718"
