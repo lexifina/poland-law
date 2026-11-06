@@ -2,10 +2,10 @@
  "record_type": "act-metadata",
  "jurisdiction": "PL",
  "source": "https://eli.gov.pl/api/acts/MP/2026/1107",
- "source_sha256": "dc638b28637911ef42300b3828df1f7426d8c3ad9052dc466e9a3bac2c556933",
+ "source_sha256": "afebf25aab81a556c80577b9a7a6ebdc72cf476df597a556df80af822a552dae",
  "in_force": "2026-11-06",
  "in_force_basis": "promulgation day of the official ELI metadata (the API gives no entry-into-force day for this act)",
- "text_status": "metadata only: text only as PDF; the official text is linked (links), not transcribed here yet",
+ "text_status": "metadata only: amended, no unified text; the official text is linked (links), not transcribed here yet",
  "links": {
   "metadata": "https://eli.gov.pl/api/acts/MP/2026/1107",
   "pdf-O": "https://eli.gov.pl/api/acts/MP/2026/1107/text/O/M20261107.pdf",
@@ -25,7 +25,7 @@
   "inForce": "IN_FORCE",
   "announcementDate": "2026-11-06",
   "promulgation": "2026-11-06",
-  "changeDate": "2026-11-09T10:31:06",
+  "changeDate": "2026-12-01T00:00:00",
   "releasedBy": [
    "MIN. INFRASTRUKTURY"
   ],
@@ -48,6 +48,12 @@
   ],
   "prints": [],
   "references": {
+   "Akty zmieniające": [
+    {
+     "id": "MP/2026/1198",
+     "date": "2026-11-30"
+    }
+   ],
    "Podstawa prawna": [
     {
      "id": "DU/2004/879"
