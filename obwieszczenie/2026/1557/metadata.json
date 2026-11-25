@@ -2,14 +2,15 @@
  "record_type": "act-metadata",
  "jurisdiction": "PL",
  "source": "https://eli.gov.pl/api/acts/DU/2026/1557",
- "source_sha256": "f7d9783d442ebabc20e1e63a2f2215c9f4781554a8f6ded9ef57cb5e59d0ef68",
+ "source_sha256": "0392673a792d6bbdd84ca44348a0ff2a6e96f3e9671a9feff3ffbf1c1ef490cf",
  "in_force": "2026-11-25",
  "in_force_basis": "promulgation day of the official ELI metadata (the API gives no entry-into-force day for this act)",
  "text_status": "metadata only: unified-text announcement (its text is the consolidated act); the official text is linked (links), not transcribed here yet",
  "links": {
   "metadata": "https://eli.gov.pl/api/acts/DU/2026/1557",
   "pdf-O": "https://eli.gov.pl/api/acts/DU/2026/1557/text/O/D20261557.pdf",
-  "pdf-I": "https://eli.gov.pl/api/acts/DU/2026/1557/text/I/D20261557.pdf"
+  "pdf-I": "https://eli.gov.pl/api/acts/DU/2026/1557/text/I/D20261557.pdf",
+  "pdf-T": "https://eli.gov.pl/api/acts/DU/2026/1557/text/T/D20261557L.pdf"
  },
  "metadata": {
   "ELI": "DU/2026/1557",
@@ -25,7 +26,7 @@
   "inForce": "IN_FORCE",
   "announcementDate": "2026-11-03",
   "promulgation": "2026-11-25",
-  "changeDate": "2026-11-26T10:41:12",
+  "changeDate": "2026-11-27T08:12:49",
   "releasedBy": [
    "MARSZAŁEK SEJMU"
   ],
@@ -68,6 +69,10 @@
    {
     "fileName": "D20261557.pdf",
     "type": "I"
+   },
+   {
+    "fileName": "D20261557L.pdf",
+    "type": "T"
    }
   ]
  }
