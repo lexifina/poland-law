@@ -1,0 +1,81 @@
+{
+ "record_type": "act-metadata",
+ "jurisdiction": "PL",
+ "source": "https://eli.gov.pl/api/acts/DU/2026/1440",
+ "source_sha256": "5621c73e53fc4c685c9454502272e33c78df85155de6dfd949ca1b4d01936eea",
+ "in_force": "2026-12-03",
+ "in_force_basis": "entryIntoForce of the official ELI metadata (dzień wejścia w życie)",
+ "text_status": "metadata only: text only as PDF; the official text is linked (links), not transcribed here yet",
+ "links": {
+  "metadata": "https://eli.gov.pl/api/acts/DU/2026/1440",
+  "pdf-O": "https://eli.gov.pl/api/acts/DU/2026/1440/text/O/D20261440.pdf",
+  "pdf-I": "https://eli.gov.pl/api/acts/DU/2026/1440/text/I/D20261440.pdf",
+  "pdf-T": "https://eli.gov.pl/api/acts/DU/2026/1440/text/T/D20261440L.pdf"
+ },
+ "metadata": {
+  "ELI": "DU/2026/1440",
+  "publisher": "DU",
+  "year": 2026,
+  "volume": 0,
+  "pos": 1440,
+  "address": "WDU20260001440",
+  "displayAddress": "Dz.U. 2026 poz. 1440",
+  "title": "Ustawa z dnia 4 września 2026 r. o zmianie ustawy - Kodeks spółek handlowych oraz ustawy o zmianie ustawy - Kodeks spółek handlowych oraz niektórych innych ustaw",
+  "type": "Ustawa",
+  "status": "obowiązujący",
+  "inForce": "IN_FORCE",
+  "announcementDate": "2026-09-04",
+  "promulgation": "2026-11-02",
+  "entryIntoForce": "2026-12-03",
+  "changeDate": "2026-11-03T13:45:36",
+  "releasedBy": [
+   "SEJM"
+  ],
+  "authorizedBody": [],
+  "obligated": [],
+  "previousTitle": [],
+  "keywords": [
+   "kodeks spółek handlowych"
+  ],
+  "keywordsNames": [],
+  "directives": [],
+  "prints": [
+   {
+    "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2737",
+    "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/2737",
+    "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/2737",
+    "number": "2737",
+    "term": 10
+   }
+  ],
+  "comments": "art. 2 wchodzi w życie z dniem 18 lutego 2027 r.",
+  "references": {
+   "Akty zmienione": [
+    {
+     "id": "DU/2026/176",
+     "date": "2027-02-18"
+    },
+    {
+     "id": "DU/2000/1037",
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  "textHTML": false,
+  "textPDF": true,
+  "texts": [
+   {
+    "fileName": "D20261440.pdf",
+    "type": "O"
+   },
+   {
+    "fileName": "D20261440.pdf",
+    "type": "I"
+   },
+   {
+    "fileName": "D20261440L.pdf",
+    "type": "T"
+   }
+  ]
+ }
+}
