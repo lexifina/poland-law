@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:13:31Z",
+ "generated": "2026-12-07T06:04:42Z",
  "latest": {
   "eli-sejm|poland/national/acts": {
    "attempt": 1,
@@ -10,33 +10,33 @@
     "method": "read again from the Sejm's own host of the API (api.sejm.gov.pl; the check reads eli.gov.pl): a text against that host's HTML of the same document with the builder's word check (check_repo.repo_words == html_words), a record field for field",
     "rows": [
      {
-      "id": "DU/2007/343",
-      "published": true,
-      "read": "https://api.sejm.gov.pl/eli/acts/DU/2007/343",
-      "verdict": "match_new"
-     },
-     {
-      "id": "DU/2009/1240",
-      "published": true,
-      "read": "https://api.sejm.gov.pl/eli/acts/DU/2009/1240",
-      "verdict": "match_new"
-     },
-     {
-      "id": "DU/2026/1310",
-      "published": true,
-      "read": "https://api.sejm.gov.pl/eli/acts/DU/2026/1310",
-      "verdict": "match_new"
-     },
-     {
-      "id": "DU/1934/947",
+      "id": "DU/1987/98",
       "published": false,
-      "read": "https://api.sejm.gov.pl/eli/acts/DU/1934/947",
+      "read": "https://api.sejm.gov.pl/eli/acts/DU/1987/98",
       "verdict": "match_new"
      },
      {
-      "id": "DU/2007/1326",
+      "id": "DU/1922/124",
       "published": false,
-      "read": "https://api.sejm.gov.pl/eli/acts/DU/2007/1326",
+      "read": "https://api.sejm.gov.pl/eli/acts/DU/1922/124",
+      "verdict": "match_new"
+     },
+     {
+      "id": "DU/2018/855",
+      "published": false,
+      "read": "https://api.sejm.gov.pl/eli/acts/DU/2018/855/text.html",
+      "verdict": "match_new"
+     },
+     {
+      "id": "DU/1933/559",
+      "published": false,
+      "read": "https://api.sejm.gov.pl/eli/acts/DU/1933/559",
+      "verdict": "match_new"
+     },
+     {
+      "id": "DU/2025/1659",
+      "published": false,
+      "read": "https://api.sejm.gov.pl/eli/acts/DU/2025/1659",
       "verdict": "match_new"
      }
     ],
@@ -44,7 +44,7 @@
     "unread": 0
    },
    "census": {
-    "checked": 148944,
+    "checked": 148947,
     "current": 164996,
     "gone": 0,
     "held": 165007,
@@ -54,26 +54,18 @@
     "repo": 165001,
     "source_in_scope": 165124
    },
-   "check_id": "pl-eli-sejm-20261206T051845Z",
-   "commits": {
-    "count": 3,
-    "from": "133f221359ca120dce03b8ddcced2eebcf113dca",
-    "to": "c20c6dc7dc332400af9432afc33b48846d972521"
-   },
+   "check_id": "pl-eli-sejm-20261207T051211Z",
+   "commits": null,
    "corpus": "poland/national/acts",
    "error": null,
-   "finished": "2026-12-06T06:13:27Z",
+   "finished": "2026-12-07T06:04:37Z",
    "flags": [],
    "gap": 134,
    "note": "the repository holds every item of the Dziennik Ustaw and the Monitor Polski (its text, or the official record where the text is not transcribed), so every listed item not held is pending-publish; 16 held items have a volume-qualified address the lists do not use (read one by one: 16 answer), 10 of them listed by plain position",
-   "outcome": "changed",
+   "outcome": "no-change",
    "published": {
     "added": [],
-    "changed": [
-     "DU/2007/343",
-     "DU/2009/1240",
-     "DU/2026/1310"
-    ],
+    "changed": [],
     "removed": []
    },
    "requests": 2928,
@@ -81,19 +73,17 @@
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [
-     "DU/2026/1310"
-    ],
+    "changed": [],
     "removed": []
    },
    "snapshot": "2026-12-04",
    "source": "eli-sejm",
-   "started": "2026-12-06T05:18:45Z",
+   "started": "2026-12-07T05:12:11Z",
    "unexplained": 0,
    "update": {
     "added": 0,
     "awaiting-text": 11,
-    "changed": 3,
+    "changed": 0,
     "confirmed": 0,
     "failed": 0,
     "held": 7,
@@ -106,11 +96,11 @@
     "metadata_differ": 0,
     "method": "every metadata.json against the register's entry read by this check (15 fields of the year lists; the record itself for a volume-qualified address); a seventh of the transcribed texts a day against the official HTML of the document each was read from, word for word, with the builder's own check (check_repo.repo_words == html_words)",
     "ok": true,
-    "texts_checked": 2675,
+    "texts_checked": 2678,
     "texts_differ": 0,
     "texts_held": 18752,
-    "texts_skipped": 4,
-    "versions_checked": 148944,
+    "texts_skipped": 1,
+    "versions_checked": 148947,
     "versions_differ": 0
    }
   }
