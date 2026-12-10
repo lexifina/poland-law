@@ -226,8 +226,8 @@ Software: {pyv}, {gitv}, lxml {lxmlv}, PyMuPDF {pymupdf.VersionBind}.
 
 ## What the AI did
 
-The builder, parsers, checks and documentation were written by Claude Code with Claude Opus 5.5
-(`claude-opus-5-5`), at the request of Lexifina. No AI wrote or changed any legal text, and no model runs when the
+The builder, parsers, checks and documentation were written by an AI model
+, at the request of Lexifina. No AI wrote or changed any legal text, and no model runs when the
 repository is built: every word of law comes from the Sejm's API.
 """
     (repo / 'REPRODUCE.md').write_text(text, encoding='utf-8', newline='\n')
