@@ -248,3 +248,5 @@ Dz.U. 1997 nr 78 poz. 483 · <https://api.sejm.gov.pl/eli/acts/DU/1997/483>
 | Art. 241 | [art-241.md](art-241.md) | 0 |  |
 | Art. 242 | [art-242.md](art-242.md) | 0 |  |
 | Art. 243 | [art-243.md](art-243.md) | 0 |  |
+
+- [notes.json](notes.json): transitional provisions spent at the end of the periods they state (Arts. 236, 237, 239, 240, 241) and the 2001 correction notice (Dz.U. 2001 nr 28 poz. 319); written by tools/constitution/notes.py.
