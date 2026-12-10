@@ -1170,6 +1170,6 @@ Software: Python 3.12.10, git version 2.46.0.windows.1, lxml 6.1.3, PyMuPDF 2.0.
 
 ## What the AI did
 
-The builder, parsers, checks and documentation were written by Claude Code with Claude Opus 5.5
-(`claude-opus-5-5`), at the request of Lexifina. No AI wrote or changed any legal text, and no model runs when the
+The builder, parsers, checks and documentation were written by an AI model
+, at the request of Lexifina. No AI wrote or changed any legal text, and no model runs when the
 repository is built: every word of law comes from the Sejm's API.
