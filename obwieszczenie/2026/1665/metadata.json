@@ -1,0 +1,78 @@
+{
+ "record_type": "act-metadata",
+ "jurisdiction": "PL",
+ "source": "https://eli.gov.pl/api/acts/DU/2026/1665",
+ "source_sha256": "3c8f9d3d613d2719a87e1bea07700e421d09592e07ea6b27af5da5bf625d6386",
+ "in_force": "2026-12-11",
+ "in_force_basis": "promulgation day of the official ELI metadata (the API gives no entry-into-force day for this act)",
+ "text_status": "metadata only: unified-text announcement (its text is the consolidated act); the official text is linked (links), not transcribed here yet",
+ "links": {
+  "metadata": "https://eli.gov.pl/api/acts/DU/2026/1665",
+  "pdf-O": "https://eli.gov.pl/api/acts/DU/2026/1665/text/O/D20261665.pdf",
+  "pdf-I": "https://eli.gov.pl/api/acts/DU/2026/1665/text/I/D20261665.pdf",
+  "pdf-T": "https://eli.gov.pl/api/acts/DU/2026/1665/text/T/D20261665L.pdf"
+ },
+ "metadata": {
+  "ELI": "DU/2026/1665",
+  "publisher": "DU",
+  "year": 2026,
+  "volume": 0,
+  "pos": 1665,
+  "address": "WDU20260001665",
+  "displayAddress": "Dz.U. 2026 poz. 1665",
+  "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 3 listopada 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi",
+  "type": "Obwieszczenie",
+  "status": "obowiązujący",
+  "inForce": "IN_FORCE",
+  "announcementDate": "2026-11-03",
+  "promulgation": "2026-12-11",
+  "changeDate": "2026-12-14T11:25:53",
+  "releasedBy": [
+   "MARSZAŁEK SEJMU"
+  ],
+  "authorizedBody": [],
+  "obligated": [],
+  "previousTitle": [],
+  "keywords": [
+   "fundusz inwestycyjny",
+   "inwestycje"
+  ],
+  "keywordsNames": [],
+  "directives": [],
+  "prints": [],
+  "references": {
+   "Podstawa prawna": [
+    {
+     "id": "DU/2000/718"
+    }
+   ],
+   "Podstawa prawna z art.": [
+    {
+     "id": "DU/2000/718",
+     "art": "art. 16 ust. 1"
+    }
+   ],
+   "Tekst jednolity dla aktu": [
+    {
+     "id": "DU/2004/1546"
+    }
+   ]
+  },
+  "textHTML": false,
+  "textPDF": true,
+  "texts": [
+   {
+    "fileName": "D20261665.pdf",
+    "type": "O"
+   },
+   {
+    "fileName": "D20261665.pdf",
+    "type": "I"
+   },
+   {
+    "fileName": "D20261665L.pdf",
+    "type": "T"
+   }
+  ]
+ }
+}
