@@ -1,15 +1,15 @@
 {
  "schema": "lexifina-trail-freshness/1",
- "as_of": "2026-12-11",
+ "as_of": "2026-12-12",
  "note": "How current this repository is, from its check trail (data/checks/): the day each official source was last read with every act held here checked against it. tools/checktrail.py reads the trail.",
- "checked_against_official_source": "2026-12-11",
+ "checked_against_official_source": "2026-12-12",
  "totals": {
-  "acts": 165045,
+  "acts": 165051,
   "by_status": {
-   "current": 148973,
+   "current": 148961,
    "pending-change": 13,
    "stale": 0,
-   "unverified": 16059,
+   "unverified": 16077,
    "source-unavailable": 0
   }
  },
@@ -18,8 +18,8 @@
    "source": "eli-sejm",
    "name": "Sejm ELI register (Dziennik Ustaw, Monitor Polski)",
    "state": "available",
-   "last_successful_check": "2026-12-11",
-   "last_successful_contact": "2026-12-11"
+   "last_successful_check": "2026-12-12",
+   "last_successful_contact": "2026-12-12"
   }
  ]
 }
