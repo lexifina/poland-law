@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T06:04:27Z",
+ "generated": "2026-12-13T06:00:13Z",
  "latest": {
   "eli-sejm|poland/national/acts": {
    "attempt": 1,
@@ -10,33 +10,33 @@
     "method": "read again from the Sejm's own host of the API (api.sejm.gov.pl; the check reads eli.gov.pl): a text against that host's HTML of the same document with the builder's word check (check_repo.repo_words == html_words), a record field for field",
     "rows": [
      {
-      "id": "DU/2026/1200",
+      "id": "DU/2026/154",
       "published": true,
-      "read": "https://api.sejm.gov.pl/eli/acts/DU/2026/1200",
+      "read": "https://api.sejm.gov.pl/eli/acts/DU/2026/154",
       "verdict": "match_new"
      },
      {
-      "id": "DU/2026/1566",
-      "published": true,
-      "read": "https://api.sejm.gov.pl/eli/acts/DU/2026/1566",
+      "id": "MP/2014/1020",
+      "published": false,
+      "read": "https://api.sejm.gov.pl/eli/acts/MP/2014/1020",
       "verdict": "match_new"
      },
      {
-      "id": "DU/2026/1655",
-      "published": true,
-      "read": "https://api.sejm.gov.pl/eli/acts/DU/2026/1655",
+      "id": "MP/1948/720",
+      "published": false,
+      "read": "https://api.sejm.gov.pl/eli/acts/MP/1948/720",
       "verdict": "match_new"
      },
      {
-      "id": "MP/2026/1217",
-      "published": true,
-      "read": "https://api.sejm.gov.pl/eli/acts/MP/2026/1217",
+      "id": "MP/1987/110",
+      "published": false,
+      "read": "https://api.sejm.gov.pl/eli/acts/MP/1987/110",
       "verdict": "match_new"
      },
      {
-      "id": "MP/2026/1218",
-      "published": true,
-      "read": "https://api.sejm.gov.pl/eli/acts/MP/2026/1218",
+      "id": "MP/2020/667",
+      "published": false,
+      "read": "https://api.sejm.gov.pl/eli/acts/MP/2020/667",
       "verdict": "match_new"
      }
     ],
@@ -44,7 +44,7 @@
     "unread": 0
    },
    "census": {
-    "checked": 148974,
+    "checked": 148988,
     "current": 165038,
     "gone": 0,
     "held": 165051,
@@ -54,175 +54,60 @@
     "repo": 165045,
     "source_in_scope": 165190
    },
-   "check_id": "pl-eli-sejm-20261212T051035Z",
+   "check_id": "pl-eli-sejm-20261213T050833Z",
    "commits": {
-    "count": 42,
-    "from": "049d739ed5fbef65744456655bda795efeb25305",
-    "to": "740aaf2a7e5f9e5e42f8a7818e2b3e7a65f719ad"
+    "count": 1,
+    "from": "4439a59e39ea1772ead94aaf2e20bf7a9e3cd24e",
+    "to": "ce8602fe6e7c1e67aca8d9730835d3ec74a95900"
    },
    "corpus": "poland/national/acts",
    "error": null,
-   "finished": "2026-12-12T06:04:24Z",
-   "flags": [
-    {
-     "detail": "2 of 148974 texts differ from the source",
-     "flag": "verify-differ"
-    }
-   ],
+   "finished": "2026-12-13T06:00:09Z",
+   "flags": [],
    "gap": 158,
    "note": "the repository holds every item of the Dziennik Ustaw and the Monitor Polski (its text, or the official record where the text is not transcribed), so every listed item not held is pending-publish; 16 held items have a volume-qualified address the lists do not use (read one by one: 16 answer), 10 of them listed by plain position",
    "outcome": "changed",
    "published": {
-    "added": [
-     "DU/2026/1200",
-     "DU/2026/1566",
-     "DU/2026/1655",
-     "MP/2026/1217",
-     "MP/2026/1218",
-     "MP/2026/1219"
-    ],
+    "added": [],
     "changed": [
-     "DU/1995/439",
-     "DU/1997/557",
-     "DU/1998/1031",
-     "DU/2000/161",
-     "DU/2001/100",
-     "DU/2001/1070",
-     "DU/2001/1840",
-     "DU/2002/1459",
-     "DU/2003/2022",
-     "DU/2004/2135",
-     "DU/2004/2535",
-     "DU/2004/535",
-     "DU/2005/1706",
-     "DU/2006/1577",
-     "DU/2006/246",
-     "DU/2007/1386",
-     "DU/2007/343",
-     "DU/2008/1358",
-     "DU/2009/11",
-     "DU/2009/1559",
-     "DU/2010/1427",
-     "DU/2010/1727",
-     "DU/2012/403",
-     "DU/2016/1947",
-     "DU/2017/393",
-     "DU/2019/1007",
-     "DU/2020/1875",
-     "DU/2021/464",
-     "DU/2023/1382",
-     "DU/2025/1571",
-     "DU/2025/416",
-     "DU/2025/690",
-     "DU/2025/822",
-     "DU/2025/845",
-     "DU/2026/1307",
-     "DU/2026/788"
+     "DU/2026/154"
     ],
     "removed": []
    },
-   "requests": 3008,
+   "requests": 2922,
    "runner": "lawwatch poland (90393d7ebe)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "DU/2026/1654",
-     "DU/2026/1655",
-     "DU/2026/1656",
-     "DU/2026/1657",
-     "DU/2026/1658",
-     "DU/2026/1659",
-     "DU/2026/1660",
-     "DU/2026/1661",
-     "MP/2026/1217",
-     "MP/2026/1218",
-     "MP/2026/1219"
-    ],
-    "changed": [
-     "DU/1995/439",
-     "DU/1997/557",
-     "DU/1998/1031",
-     "DU/2000/161",
-     "DU/2000/718",
-     "DU/2001/100",
-     "DU/2001/1070",
-     "DU/2001/1840",
-     "DU/2002/1459",
-     "DU/2003/2022",
-     "DU/2004/535",
-     "DU/2004/2535",
-     "DU/2005/1706",
-     "DU/2006/246",
-     "DU/2006/1577",
-     "DU/2007/343",
-     "DU/2007/1386",
-     "DU/2008/1358",
-     "DU/2009/11",
-     "DU/2009/1559",
-     "DU/2010/1427",
-     "DU/2010/1727",
-     "DU/2012/403",
-     "DU/2012/1389",
-     "DU/2013/1585",
-     "DU/2014/1829",
-     "DU/2015/2266",
-     "DU/2016/1916",
-     "DU/2016/1947",
-     "DU/2017/393",
-     "DU/2018/717",
-     "DU/2019/339",
-     "DU/2019/1007",
-     "DU/2020/629",
-     "DU/2020/2260",
-     "DU/2021/464",
-     "DU/2021/2434",
-     "DU/2022/2769",
-     "DU/2023/1382",
-     "DU/2023/2022",
-     "DU/2024/46",
-     "DU/2024/1233",
-     "DU/2024/1818",
-     "DU/2025/416",
-     "DU/2025/690",
-     "DU/2025/822",
-     "DU/2025/845",
-     "DU/2025/1571",
-     "DU/2026/788",
-     "DU/2026/1307"
-    ],
-    "removed": [
-     "DU/2026/154"
-    ]
+    "added": [],
+    "changed": [],
+    "removed": []
    },
    "snapshot": "2026-12-11",
    "source": "eli-sejm",
-   "started": "2026-12-12T05:10:35Z",
+   "started": "2026-12-13T05:08:33Z",
    "unexplained": 0,
    "update": {
-    "added": 6,
+    "added": 0,
     "awaiting-text": 13,
-    "changed": 36,
-    "confirmed": 16,
+    "changed": 1,
+    "confirmed": 0,
     "failed": 0,
     "held": 7,
     "in-force-later": 138
    },
    "verify": {
     "cycle_days": 7,
-    "examples": [
-     "DU/2026/154: metadata.json is not the register's entry (changed 2026-12-11)",
-     "DU/1989/154 (DU/2023/1966): official 8773 words, here 8641; at 7877: 'kancelaryjnych . Art . 70 . 1 .'"
-    ],
+    "examples": [],
     "metadata_checked": 146313,
-    "metadata_differ": 1,
+    "metadata_differ": 0,
     "method": "every metadata.json against the register's entry read by this check (15 fields of the year lists; the record itself for a volume-qualified address); a seventh of the transcribed texts a day against the official HTML of the document each was read from, word for word, with the builder's own check (check_repo.repo_words == html_words)",
-    "ok": false,
-    "texts_checked": 2661,
-    "texts_differ": 1,
+    "ok": true,
+    "texts_checked": 2675,
+    "texts_differ": 0,
     "texts_held": 18753,
-    "texts_skipped": 18,
-    "versions_checked": 148974,
-    "versions_differ": 2
+    "texts_skipped": 4,
+    "versions_checked": 148988,
+    "versions_differ": 0
    }
   }
  },

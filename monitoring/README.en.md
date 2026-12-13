@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Poland only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-12 06:04 UTC, Sejm ELI register (Dziennik Ustaw, Monitor Polski): 3008 addresses read; 11 added, 50 changed, 1 removed; changes found; 158 not published, 0 of them with no reason. Flags: `verify-differ`.
+**Last check:** 2026-12-13 06:00 UTC, Sejm ELI register (Dziennik Ustaw, Monitor Polski): 2922 addresses read; 0 added, 0 changed, 0 removed; changes found; 158 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Sejm ELI register (Dziennik Ustaw, Monitor Polski)](https://api.sejm.gov.pl/eli) | `ustawa/`, `rozporzadzenie/`, `konstytucja/`, `monitor-polski/`, `…` | daily | 2026-12-12 06:04 UTC | changes found | watched |
+| [Sejm ELI register (Dziennik Ustaw, Monitor Polski)](https://api.sejm.gov.pl/eli) | `ustawa/`, `rozporzadzenie/`, `konstytucja/`, `monitor-polski/`, `…` | daily | 2026-12-13 06:00 UTC | changes found | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-13 05:08](checks/2026-12.md#pl-eli-sejm-20261213t050833z) | eli-sejm | 2922 | 0 | 0 | 0 | 158 (0) | changes found | [1](https://github.com/lexifina/poland-law/compare/4439a59e39ea...ce8602fe6e7c) |
 | [2026-12-12 05:10](checks/2026-12.md#pl-eli-sejm-20261212t051035z) | eli-sejm | 3008 | 11 | 50 | 1 | 158 (0) | changes found `verify-differ` | [42](https://github.com/lexifina/poland-law/compare/049d739ed5fb...740aaf2a7e5f) |
 | [2026-12-11 05:10](checks/2026-12.md#pl-eli-sejm-20261211t051036z) | eli-sejm | 3027 | 10 | 64 | 1 | 153 (0) | changes found `verify-differ` | [59](https://github.com/lexifina/poland-law/compare/331a32b5b562...0f107fda69ac) |
 | [2026-12-10 05:10](checks/2026-12.md#pl-eli-sejm-20261210t051021z) | eli-sejm | 2985 | 0 | 0 | 0 | 150 (0) | changes found | [7](https://github.com/lexifina/poland-law/compare/45317eeb0dfb...761aa9b25f44) |
