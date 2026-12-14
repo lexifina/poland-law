@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T06:00:13Z",
+ "generated": "2026-12-14T06:02:06Z",
  "latest": {
   "eli-sejm|poland/national/acts": {
    "attempt": 1,
@@ -10,33 +10,33 @@
     "method": "read again from the Sejm's own host of the API (api.sejm.gov.pl; the check reads eli.gov.pl): a text against that host's HTML of the same document with the builder's word check (check_repo.repo_words == html_words), a record field for field",
     "rows": [
      {
-      "id": "DU/2026/154",
+      "id": "DU/2026/1606",
       "published": true,
-      "read": "https://api.sejm.gov.pl/eli/acts/DU/2026/154",
+      "read": "https://api.sejm.gov.pl/eli/acts/DU/2026/1606",
       "verdict": "match_new"
      },
      {
-      "id": "MP/2014/1020",
+      "id": "DU/1953/56",
       "published": false,
-      "read": "https://api.sejm.gov.pl/eli/acts/MP/2014/1020",
+      "read": "https://api.sejm.gov.pl/eli/acts/DU/1953/56",
       "verdict": "match_new"
      },
      {
-      "id": "MP/1948/720",
+      "id": "DU/2026/1361",
       "published": false,
-      "read": "https://api.sejm.gov.pl/eli/acts/MP/1948/720",
+      "read": "https://api.sejm.gov.pl/eli/acts/DU/2026/1361",
       "verdict": "match_new"
      },
      {
-      "id": "MP/1987/110",
+      "id": "DU/1991/281",
       "published": false,
-      "read": "https://api.sejm.gov.pl/eli/acts/MP/1987/110",
+      "read": "https://api.sejm.gov.pl/eli/acts/DU/1991/281",
       "verdict": "match_new"
      },
      {
-      "id": "MP/2020/667",
+      "id": "MP/1997/94",
       "published": false,
-      "read": "https://api.sejm.gov.pl/eli/acts/MP/2020/667",
+      "read": "https://api.sejm.gov.pl/eli/acts/MP/1997/94",
       "verdict": "match_new"
      }
     ],
@@ -44,37 +44,37 @@
     "unread": 0
    },
    "census": {
-    "checked": 148988,
-    "current": 165038,
+    "checked": 148992,
+    "current": 165039,
     "gone": 0,
-    "held": 165051,
+    "held": 165052,
     "newest_at_source": "MP/2026/1219",
     "newest_in_repo": "MP/2026/1219",
     "pending": 13,
-    "repo": 165045,
+    "repo": 165046,
     "source_in_scope": 165190
    },
-   "check_id": "pl-eli-sejm-20261213T050833Z",
+   "check_id": "pl-eli-sejm-20261214T051013Z",
    "commits": {
     "count": 1,
-    "from": "4439a59e39ea1772ead94aaf2e20bf7a9e3cd24e",
-    "to": "ce8602fe6e7c1e67aca8d9730835d3ec74a95900"
+    "from": "eab86b981ba36d628c04be93cafeb7d73efdcdbf",
+    "to": "f0f0d82e4b8cd7d77e19f0ef5fcfcee9d08e3914"
    },
    "corpus": "poland/national/acts",
    "error": null,
-   "finished": "2026-12-13T06:00:09Z",
+   "finished": "2026-12-14T06:02:02Z",
    "flags": [],
-   "gap": 158,
+   "gap": 157,
    "note": "the repository holds every item of the Dziennik Ustaw and the Monitor Polski (its text, or the official record where the text is not transcribed), so every listed item not held is pending-publish; 16 held items have a volume-qualified address the lists do not use (read one by one: 16 answer), 10 of them listed by plain position",
    "outcome": "changed",
    "published": {
-    "added": [],
-    "changed": [
-     "DU/2026/154"
+    "added": [
+     "DU/2026/1606"
     ],
+    "changed": [],
     "removed": []
    },
-   "requests": 2922,
+   "requests": 2928,
    "runner": "lawwatch poland (90393d7ebe)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -84,29 +84,29 @@
    },
    "snapshot": "2026-12-11",
    "source": "eli-sejm",
-   "started": "2026-12-13T05:08:33Z",
+   "started": "2026-12-14T05:10:13Z",
    "unexplained": 0,
    "update": {
-    "added": 0,
+    "added": 1,
     "awaiting-text": 13,
-    "changed": 1,
+    "changed": 0,
     "confirmed": 0,
     "failed": 0,
     "held": 7,
-    "in-force-later": 138
+    "in-force-later": 137
    },
    "verify": {
     "cycle_days": 7,
     "examples": [],
-    "metadata_checked": 146313,
+    "metadata_checked": 146314,
     "metadata_differ": 0,
     "method": "every metadata.json against the register's entry read by this check (15 fields of the year lists; the record itself for a volume-qualified address); a seventh of the transcribed texts a day against the official HTML of the document each was read from, word for word, with the builder's own check (check_repo.repo_words == html_words)",
     "ok": true,
-    "texts_checked": 2675,
+    "texts_checked": 2678,
     "texts_differ": 0,
     "texts_held": 18753,
-    "texts_skipped": 4,
-    "versions_checked": 148988,
+    "texts_skipped": 1,
+    "versions_checked": 148992,
     "versions_differ": 0
    }
   }
