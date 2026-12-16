@@ -8,9 +8,9 @@ Jak global-law mierzy aktualność wszystkich państw: [global-law FRESHNESS.md]
 
 ### Rejestr ELI Sejmu (Dziennik Ustaw, Monitor Polski) · `poland/national/acts`
 
-- Oficjalne źródło ostatnio odczytane, a każdy akt przechowywany tutaj z nim porównany: **2026-12-15 06:03 UTC**.
-- Aktów tutaj: 165 057; aktualnych względem źródła: 165 045; zmienionych w źródle od wersji tutaj: 12; nieobecnych już w źródle: 0.
-- Compared with the source in this read: 148 998 of the 165 057 acts held here; the others were not compared in this read (see the check's note).
-- Nieopublikowane: 166 (źródło nie opublikowało jeszcze tekstu: 12, wstrzymane przez kontrolę: 7, wchodzi w życie później: 147); bez podanej przyczyny: 0.
+- Oficjalne źródło ostatnio odczytane, a każdy akt przechowywany tutaj z nim porównany: **2026-12-16 06:03 UTC**.
+- Aktów tutaj: 165 064; aktualnych względem źródła: 165 051; zmienionych w źródle od wersji tutaj: 13; nieobecnych już w źródle: 0.
+- Compared with the source in this read: 149 005 of the 165 064 acts held here; the others were not compared in this read (see the check's note).
+- Nieopublikowane: 171 (źródło nie opublikowało jeszcze tekstu: 13, wstrzymane przez kontrolę: 7, wchodzi w życie później: 151); bez podanej przyczyny: 0.
 
 Szczegóły: [monitoring/](monitoring/README.md). Dla programów: [data/checks/latest.json](data/checks/latest.json).
