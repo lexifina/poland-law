@@ -7,12 +7,16 @@
     python tools/na_dzien.py 2024-01-01 <regulation> §3       # § 3 of a regulation (par-003.md; also p3)
 
 Each commit carries the day its change took effect in an `In-force:` trailer; the text in force on a day is the last
-commit on or before it that touches the act. Standard library only.
+commit on or before it that touches the act. Correction commits are read as tools/on.py reads them
+(tools/corrections_reader.py): one that names the days it corrects (Corrects: <act> <from>..<to>) changes the
+files it names on those days only. Standard library only.
 """
 import datetime as dt
 import re
 import subprocess
 import sys
+
+import corrections_reader as cr
 
 
 def git(*args: str) -> str:
@@ -48,11 +52,23 @@ def file_for(key: str) -> str:
 
 def commit_on(day: str, act: str) -> str:
     out = git('log', '--format=%H%x09%(trailers:key=In-force,valueonly,separator=)', 'main', '--', act)
+    skip = cr.skip()
     for line in out.splitlines():
         h, _, d = line.partition('\t')
-        if d.strip() and d.strip() <= day:
+        d = cr.day_of(h, d.strip())
+        if h not in skip and d and d <= day:
             return h
     return ''
+
+
+def files_on(day: str, act: str, commit: str) -> dict[str, str]:
+    """{path: blob id} of the act's files on the day: the commit's, with the corrections holding the day applied."""
+    files = {}
+    if commit:
+        for entry in git('-c', 'core.quotePath=false', 'ls-tree', '-r', commit, f'{act}/').splitlines():
+            meta, _, path = entry.partition('\t')
+            files[path] = meta.split()[2]
+    return cr.corrected(day, act, files)
 
 
 def main():
@@ -62,20 +78,19 @@ def main():
     day, act = sys.argv[1], sys.argv[2].strip('/')
     dt.date.fromisoformat(day)
     commit = commit_on(day, act)
-    if not commit:
+    blobs = files_on(day, act, commit)
+    if not blobs:
         sys.exit(f'{act} is not in the record on {day}.')
     if len(sys.argv) > 3:
         name = file_for(sys.argv[3])
-        try:
-            sys.stdout.write(git('show', f'{commit}:{act}/{name}'))
-        except subprocess.CalledProcessError:
+        if f'{act}/{name}' not in blobs:
             sys.exit(f'{act}/{name} was not in the text on {day}.')
+        sys.stdout.write(git('cat-file', 'blob', blobs[f'{act}/{name}']))
         return
-    files = [f for f in git('ls-tree', '-r', '--name-only', commit, f'{act}/').split('\n')
-             if f.endswith('.md') and not f.endswith('/README.md')]
+    files = [f for f in blobs if f.endswith('.md') and not f.endswith('/README.md')]
     # one `git cat-file --batch` for every file (one `git show` per file is slow for a code of a thousand articles)
     files = sorted(files, key=order)
-    data = subprocess.run(['git', 'cat-file', '--batch'], input=''.join(f'{commit}:{f}\n' for f in files).encode(),
+    data = subprocess.run(['git', 'cat-file', '--batch'], input=''.join(f'{blobs[f]}\n' for f in files).encode(),
                           capture_output=True, check=True).stdout
     pos = 0
     for _ in files:
