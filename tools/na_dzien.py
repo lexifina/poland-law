@@ -50,8 +50,20 @@ def file_for(key: str) -> str:
     return key if key.endswith('.md') else f'{key}.md'
 
 
-def commit_on(day: str, act: str) -> str:
-    out = git('log', '--format=%H%x09%(trailers:key=In-force,valueonly,separator=)', 'main', '--', act)
+def names(act: str) -> list[str]:
+    """The act's folders: as given, and the other name data/paths.json on main gives it (id <-> folder). On
+    2026-11-10 every act moved from <id>/ to <kind>/<year>/<number>/; commits before that hold the old folder."""
+    import json
+    try:
+        paths = json.loads(git('show', 'main:data/paths.json')).get('paths') or {}
+    except (subprocess.CalledProcessError, ValueError):
+        paths = {}
+    other = paths.get(act) or {v: k for k, v in paths.items()}.get(act)
+    return [act] + ([other] if other and other != act else [])
+
+
+def commit_on(day: str, *acts: str) -> str:
+    out = git('log', '--format=%H%x09%(trailers:key=In-force,valueonly,separator=)', 'main', '--', *acts)
     skip = cr.skip()
     for line in out.splitlines():
         h, _, d = line.partition('\t')
@@ -77,8 +89,14 @@ def main():
         sys.exit(__doc__)
     day, act = sys.argv[1], sys.argv[2].strip('/')
     dt.date.fromisoformat(day)
-    commit = commit_on(day, act)
-    blobs = files_on(day, act, commit)
+    folders = names(act)
+    commit = commit_on(day, *folders)
+    blobs = {}
+    for folder in folders:  # the act's folder in that commit: its folder now, or its id before the move
+        blobs = files_on(day, folder, commit)
+        if blobs:
+            act = folder
+            break
     if not blobs:
         sys.exit(f'{act} is not in the record on {day}.')
     if len(sys.argv) > 3:

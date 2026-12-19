@@ -18,6 +18,8 @@ Finding these means reading every commit message, so a long history lists them i
 through the commit its first line names (`python tools/corrections_reader.py --index` rewrites it); a read scans only
 the commits after that one. Standard library only.
 """
+from __future__ import annotations  # readers that support Python 3.8
+
 import datetime as dt
 import re
 import subprocess
@@ -26,7 +28,7 @@ import sys
 INDEX = 'data/corrections.tsv'
 # kind 'range': from, to ('' when open), act path, files (named by Files:, joined by '|'; '' = what the commit changes)
 # kind 'redates': from = the day, act_path = the commit (or prefix) it dates
-COLUMNS = ['commit', 'kind', 'from', 'to', 'act_path', 'files']
+COLUMNS = ['commit', 'kind', 'from', 'to', 'act_path', 'files', 'in_force']
 SPAN = re.compile(r'(?:(.*\S)\s+)?(\d{4}-\d{2}-\d{2})\.\.(\d{4}-\d{2}-\d{2})?')
 REDATES = re.compile(r'^Redates:\s*([0-9a-f]{7,40})\s+(\d{4}-\d{2}-\d{2})\s*$', re.M)
 FORMAT = ('%H%x1e%an%x1e%(trailers:key=Kind,valueonly,separator=%x1f)%x1e%(trailers:key=Corrects,valueonly,'
@@ -57,17 +59,21 @@ def scan(span: str) -> list[list[str]]:
         if not h:
             continue
         if author == 'Lexifina':
-            rows += [[h, 'redates', day, '', target, ''] for target, day in REDATES.findall(block)]
+            rows += [[h, 'redates', day, '', target, '', ''] for target, day in REDATES.findall(block)]
         if 'correction' not in [k.strip() for k in kind.split('\x1f')]:
             continue
+        own = (re.findall(r'^In-force:\s*(\d{4}-\d{2}-\d{2})', block, re.M) or [''])[0]
         given = [p.strip().rstrip('/') for p in apath.split('\x1f') if p.strip()]
         listed = [p.strip() for p in named.split('\x1f') if p.strip()]
-        for i, line in enumerate(c for c in cor.split('\x1f') if c.strip()):
+        lines = [c for c in cor.split('\x1f') if c.strip()]
+        for i, line in enumerate(lines):
             m = SPAN.fullmatch(line.strip())
             if m and (m.group(1) or i < len(given)):
-                base = given[i] if i < len(given) else m.group(1)
+                # as on.py: the i-th Act-path, else the folder the Files share (one act), else the act's name
+                dirs = {p.rsplit('/', 1)[0] for p in listed if '/' in p}
+                base = given[i] if i < len(given) else dirs.pop() if len(dirs) == 1 and len(lines) == 1 else m.group(1)
                 rows.append([h, 'range', m.group(2), m.group(3) or '', base,
-                             '|'.join(p for p in listed if _under(p, base))])
+                             '|'.join(p for p in listed if _under(p, base)), own])
     return rows
 
 
@@ -85,7 +91,7 @@ def rows() -> list[list[str]]:
 
 
 def skip() -> set[str]:
-    """The ranged correction commits: not versions of their act."""
+    """The ranged correction commits: not versions of their act (as on.py and global-law's tools/law.py read them)."""
     return {r[0] for r in rows() if r[1] == 'range'}
 
 
