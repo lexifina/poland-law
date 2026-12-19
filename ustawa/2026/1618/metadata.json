@@ -1,0 +1,90 @@
+{
+ "record_type": "act-metadata",
+ "jurisdiction": "PL",
+ "source": "https://eli.gov.pl/api/acts/DU/2026/1618",
+ "source_sha256": "00f95c018bf3ca96681a1eba4789e03afdeea2abaaa3f7ded8d45da1f6758558",
+ "in_force": "2026-12-19",
+ "in_force_basis": "entryIntoForce of the official ELI metadata (dzień wejścia w życie)",
+ "text_status": "metadata only: text only as PDF; the official text is linked (links), not transcribed here yet",
+ "links": {
+  "metadata": "https://eli.gov.pl/api/acts/DU/2026/1618",
+  "pdf-O": "https://eli.gov.pl/api/acts/DU/2026/1618/text/O/D20261618.pdf",
+  "pdf-I": "https://eli.gov.pl/api/acts/DU/2026/1618/text/I/D20261618.pdf",
+  "pdf-T": "https://eli.gov.pl/api/acts/DU/2026/1618/text/T/D20261618L.pdf"
+ },
+ "metadata": {
+  "ELI": "DU/2026/1618",
+  "publisher": "DU",
+  "year": 2026,
+  "volume": 0,
+  "pos": 1618,
+  "address": "WDU20260001618",
+  "displayAddress": "Dz.U. 2026 poz. 1618",
+  "title": "Ustawa z dnia 22 października 2026 r. o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz ustawy o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi",
+  "type": "Ustawa",
+  "status": "obowiązujący",
+  "inForce": "IN_FORCE",
+  "announcementDate": "2026-10-22",
+  "promulgation": "2026-12-04",
+  "entryIntoForce": "2026-12-19",
+  "changeDate": "2026-12-07T14:45:21",
+  "releasedBy": [
+   "SEJM"
+  ],
+  "authorizedBody": [],
+  "obligated": [],
+  "previousTitle": [],
+  "keywords": [
+   "świadczenia lecznicze",
+   "finanse publiczne",
+   "choroby zakaźne",
+   "opieka zdrowotna"
+  ],
+  "keywordsNames": [],
+  "directives": [],
+  "prints": [
+   {
+    "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3143",
+    "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/3143",
+    "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/3143",
+    "number": "3143",
+    "term": 10
+   },
+   {
+    "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3153",
+    "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/3153",
+    "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/3153",
+    "number": "3153",
+    "term": 10
+   }
+  ],
+  "references": {
+   "Akty zmienione": [
+    {
+     "id": "DU/2008/1570",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "DU/2004/2135",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  "textHTML": false,
+  "textPDF": true,
+  "texts": [
+   {
+    "fileName": "D20261618.pdf",
+    "type": "O"
+   },
+   {
+    "fileName": "D20261618.pdf",
+    "type": "I"
+   },
+   {
+    "fileName": "D20261618L.pdf",
+    "type": "T"
+   }
+  ]
+ }
+}
