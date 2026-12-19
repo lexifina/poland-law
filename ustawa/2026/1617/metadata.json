@@ -1,0 +1,73 @@
+{
+ "record_type": "act-metadata",
+ "jurisdiction": "PL",
+ "source": "https://eli.gov.pl/api/acts/DU/2026/1617",
+ "source_sha256": "d005c507c6fda62c36e21ad0117396d6a1eb4962ca2b300d44ab21a376a9ebc8",
+ "in_force": "2026-12-19",
+ "in_force_basis": "entryIntoForce of the official ELI metadata (dzień wejścia w życie)",
+ "text_status": "metadata only: text only as PDF; the official text is linked (links), not transcribed here yet",
+ "links": {
+  "metadata": "https://eli.gov.pl/api/acts/DU/2026/1617",
+  "pdf-O": "https://eli.gov.pl/api/acts/DU/2026/1617/text/O/D20261617.pdf",
+  "pdf-I": "https://eli.gov.pl/api/acts/DU/2026/1617/text/I/D20261617.pdf",
+  "pdf-T": "https://eli.gov.pl/api/acts/DU/2026/1617/text/T/D20261617L.pdf"
+ },
+ "metadata": {
+  "ELI": "DU/2026/1617",
+  "publisher": "DU",
+  "year": 2026,
+  "volume": 0,
+  "pos": 1617,
+  "address": "WDU20260001617",
+  "displayAddress": "Dz.U. 2026 poz. 1617",
+  "title": "Ustawa z dnia 22 października 2026 r. o ratyfikacji Umowy między Rzecząpospolitą Polską a Republiką Filipin o przekazywaniu osób skazanych, podpisanej w Warszawie dnia 8 czerwca 2026 r.",
+  "type": "Ustawa",
+  "status": "akt jednorazowy",
+  "inForce": "IN_FORCE",
+  "announcementDate": "2026-10-22",
+  "promulgation": "2026-12-04",
+  "entryIntoForce": "2026-12-19",
+  "changeDate": "2026-12-07T14:43:35",
+  "releasedBy": [
+   "SEJM"
+  ],
+  "authorizedBody": [],
+  "obligated": [],
+  "previousTitle": [],
+  "keywords": [
+   "umowy międzynarodowe",
+   "ratyfikacja",
+   "skazani"
+  ],
+  "keywordsNames": [
+   "Filipiny"
+  ],
+  "directives": [],
+  "prints": [
+   {
+    "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3013",
+    "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/3013",
+    "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/3013",
+    "number": "3013",
+    "term": 10
+   }
+  ],
+  "references": {},
+  "textHTML": false,
+  "textPDF": true,
+  "texts": [
+   {
+    "fileName": "D20261617.pdf",
+    "type": "O"
+   },
+   {
+    "fileName": "D20261617.pdf",
+    "type": "I"
+   },
+   {
+    "fileName": "D20261617L.pdf",
+    "type": "T"
+   }
+  ]
+ }
+}
