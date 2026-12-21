@@ -6,18 +6,19 @@
 
 Jak global-law monitoruje wszystkie państwa: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Ta strona robi to samo tylko dla jednego państwa (Polska): każde odczytanie oficjalnego źródła, kiedy nastąpiło i co z niego wynikło (akty dodane, zmienione i uchylone). Postać do odczytu maszynowego: [data/checks/](../data/checks/) (JSON Lines, schemat `lexifina-check/1`), w `git log` jako commity `Kind: check`, a miesiąc po miesiącu w [checks/](checks/).
 
-**Ostatnie sprawdzenie:** 2026-12-20 16:49 UTC, Rejestr ELI Sejmu (Dziennik Ustaw, Monitor Polski): odczytano 85 adresów; dodane 0, zmienione 0, uchylone 0; źródło nie odpowiedziało; nieopublikowane 0, w tym bez podanej przyczyny 0.
+**Ostatnie sprawdzenie:** 2026-12-21 06:02 UTC, Rejestr ELI Sejmu (Dziennik Ustaw, Monitor Polski): odczytano 2933 adresów; dodane 0, zmienione 2, uchylone 0; znaleziono zmiany; nieopublikowane 181, w tym bez podanej przyczyny 0. Oznaczenia: `verify-differ`.
 
 ## Źródła
 
 | Źródło | Foldery | Jak często | Ostatnie udane sprawdzenie | Ostatni wynik | Stan |
 | --- | --- | --- | --- | --- | --- |
-| [Rejestr ELI Sejmu (Dziennik Ustaw, Monitor Polski)](https://api.sejm.gov.pl/eli) | `ustawa/`, `rozporzadzenie/`, `konstytucja/`, `monitor-polski/`, `…` | codziennie | 2026-12-19 06:03 UTC | źródło nie odpowiedziało | śledzone |
+| [Rejestr ELI Sejmu (Dziennik Ustaw, Monitor Polski)](https://api.sejm.gov.pl/eli) | `ustawa/`, `rozporzadzenie/`, `konstytucja/`, `monitor-polski/`, `…` | codziennie | 2026-12-21 06:02 UTC | znaleziono zmiany | śledzone |
 
 ## Ostatnie 30 dni
 
 | Początek (UTC) | Źródło | Odczytano | Dodane | Zmienione | Uchylone | Nieopublikowane (bez przyczyny) | Wynik | Commity |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-21 05:08](checks/2026-12.md#pl-eli-sejm-20261221t050856z) | eli-sejm | 2933 | 0 | 2 | 0 | 181 (0) | znaleziono zmiany `verify-differ` | [6](https://github.com/lexifina/poland-law/compare/bddd5e4b4513...bc85772a29b3) |
 | [2026-12-20 16:47](checks/2026-12.md#pl-eli-sejm-20261220t164743z) | eli-sejm | 85 | 0 | 0 | 0 | 0 (0) | źródło nie odpowiedziało | — |
 | [2026-12-20 12:13](checks/2026-12.md#pl-eli-sejm-20261220t121323z) | eli-sejm | 90 | 0 | 0 | 0 | 0 (0) | źródło nie odpowiedziało | — |
 | [2026-12-20 09:03](checks/2026-12.md#pl-eli-sejm-20261220t090336z) | eli-sejm | 85 | 0 | 0 | 0 | 0 (0) | źródło nie odpowiedziało | — |

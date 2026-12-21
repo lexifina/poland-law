@@ -1,37 +1,129 @@
 {
- "generated": "2026-12-20T16:49:24Z",
+ "generated": "2026-12-21T06:02:18Z",
  "latest": {
   "eli-sejm|poland/national/acts": {
-   "attempt": 4,
-   "audit": null,
-   "census": {},
-   "check_id": "pl-eli-sejm-20261220T164743Z",
-   "commits": null,
+   "attempt": 1,
+   "audit": {
+    "match_neither": 0,
+    "match_new": 5,
+    "match_old": 0,
+    "method": "read again from the Sejm's own host of the API (api.sejm.gov.pl; the check reads eli.gov.pl): a text against that host's HTML of the same document with the builder's word check (check_repo.repo_words == html_words), a record field for field",
+    "rows": [
+     {
+      "id": "DU/1997/679",
+      "published": true,
+      "read": "https://api.sejm.gov.pl/eli/acts/DU/1997/679",
+      "verdict": "match_new"
+     },
+     {
+      "id": "DU/2007/343",
+      "published": true,
+      "read": "https://api.sejm.gov.pl/eli/acts/DU/2007/343",
+      "verdict": "match_new"
+     },
+     {
+      "id": "DU/2016/64",
+      "published": true,
+      "read": "https://api.sejm.gov.pl/eli/acts/DU/2016/64",
+      "verdict": "match_new"
+     },
+     {
+      "id": "DU/2022/936",
+      "published": true,
+      "read": "https://api.sejm.gov.pl/eli/acts/DU/2022/936",
+      "verdict": "match_new"
+     },
+     {
+      "id": "DU/2026/1705",
+      "published": true,
+      "read": "https://api.sejm.gov.pl/eli/acts/DU/2026/1705",
+      "verdict": "match_new"
+     }
+    ],
+    "sampled": 5,
+    "unread": 0
+   },
+   "census": {
+    "checked": 149057,
+    "current": 165107,
+    "gone": 0,
+    "held": 165120,
+    "newest_at_source": "MP/2026/1244",
+    "newest_in_repo": "MP/2026/1244",
+    "pending": 13,
+    "repo": 165114,
+    "source_in_scope": 165282
+   },
+   "check_id": "pl-eli-sejm-20261221T050856Z",
+   "commits": {
+    "count": 6,
+    "from": "bddd5e4b4513b0de294fa54e9ecd44c95cdbab0c",
+    "to": "bc85772a29b303054d0c99870193b745e6a74026"
+   },
    "corpus": "poland/national/acts",
-   "error": "SourceError: HTTP 404 for https://api.sejm.gov.pl/eli/acts/DU/2002",
-   "finished": "2026-12-20T16:49:22Z",
-   "flags": [],
-   "gap": 0,
-   "note": null,
-   "outcome": "source-error",
+   "error": null,
+   "finished": "2026-12-21T06:02:15Z",
+   "flags": [
+    {
+     "detail": "1 of 149057 texts differ from the source",
+     "flag": "verify-differ"
+    }
+   ],
+   "gap": 181,
+   "note": "the repository holds every item of the Dziennik Ustaw and the Monitor Polski (its text, or the official record where the text is not transcribed), so every listed item not held is pending-publish; 16 held items have a volume-qualified address the lists do not use (read one by one: 16 answer), 10 of them listed by plain position",
+   "outcome": "changed",
    "published": {
     "added": [],
-    "changed": [],
+    "changed": [
+     "DU/1997/679",
+     "DU/2007/343",
+     "DU/2016/64",
+     "DU/2022/936",
+     "DU/2026/1705",
+     "DU/2026/592"
+    ],
     "removed": []
    },
-   "requests": 85,
+   "requests": 2933,
    "runner": "lawwatch poland (90393d7ebe)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [],
+    "changed": [
+     "DU/2022/936",
+     "DU/2025/1461"
+    ],
     "removed": []
    },
-   "snapshot": null,
+   "snapshot": "2026-12-18",
    "source": "eli-sejm",
-   "started": "2026-12-20T16:47:43Z",
+   "started": "2026-12-21T05:08:56Z",
    "unexplained": 0,
-   "verify": null
+   "update": {
+    "added": 0,
+    "awaiting-text": 13,
+    "changed": 6,
+    "confirmed": 0,
+    "failed": 0,
+    "held": 7,
+    "in-force-later": 161
+   },
+   "verify": {
+    "cycle_days": 7,
+    "examples": [
+     "DU/2025/1461: metadata.json is not the register's entry (changed 2026-12-04)"
+    ],
+    "metadata_checked": 146382,
+    "metadata_differ": 1,
+    "method": "every metadata.json against the register's entry read by this check (15 fields of the year lists; the record itself for a volume-qualified address); a seventh of the transcribed texts a day against the official HTML of the document each was read from, word for word, with the builder's own check (check_repo.repo_words == html_words)",
+    "ok": false,
+    "texts_checked": 2675,
+    "texts_differ": 0,
+    "texts_held": 18753,
+    "texts_skipped": 4,
+    "versions_checked": 149057,
+    "versions_differ": 1
+   }
   }
  },
  "schema": "lexifina-check/1"
