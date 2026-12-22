@@ -1,0 +1,87 @@
+{
+ "record_type": "act-metadata",
+ "jurisdiction": "PL",
+ "source": "https://eli.gov.pl/api/acts/DU/2026/1632",
+ "source_sha256": "1a9f0bf824dd90491f7bbf2f6fa10f9b07acbcefd9993eb5fbeb07a003beff20",
+ "in_force": "2026-12-22",
+ "in_force_basis": "entryIntoForce of the official ELI metadata (dzień wejścia w życie)",
+ "text_status": "metadata only: text only as PDF; the official text is linked (links), not transcribed here yet",
+ "links": {
+  "metadata": "https://eli.gov.pl/api/acts/DU/2026/1632",
+  "pdf-O": "https://eli.gov.pl/api/acts/DU/2026/1632/text/O/D20261632.pdf",
+  "pdf-I": "https://eli.gov.pl/api/acts/DU/2026/1632/text/I/D20261632.pdf",
+  "pdf-T": "https://eli.gov.pl/api/acts/DU/2026/1632/text/T/D20261632L.pdf"
+ },
+ "metadata": {
+  "ELI": "DU/2026/1632",
+  "publisher": "DU",
+  "year": 2026,
+  "volume": 0,
+  "pos": 1632,
+  "address": "WDU20260001632",
+  "displayAddress": "Dz.U. 2026 poz. 1632",
+  "title": "Ustawa z dnia 8 października 2026 r. o zmianie ustawy - Prawo ochrony środowiska oraz niektórych innych ustaw",
+  "type": "Ustawa",
+  "status": "obowiązujący",
+  "inForce": "IN_FORCE",
+  "announcementDate": "2026-10-08",
+  "promulgation": "2026-12-07",
+  "entryIntoForce": "2026-12-22",
+  "changeDate": "2026-12-09T12:14:03",
+  "releasedBy": [
+   "SEJM"
+  ],
+  "authorizedBody": [],
+  "obligated": [],
+  "previousTitle": [],
+  "keywords": [
+   "ochrona środowiska",
+   "wodne prawo"
+  ],
+  "keywordsNames": [
+   "Inspekcja Ochrony  Środowiska"
+  ],
+  "directives": [],
+  "prints": [
+   {
+    "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3001",
+    "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/3001",
+    "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/3001",
+    "number": "3001",
+    "term": 10
+   }
+  ],
+  "references": {
+   "Akty zmienione": [
+    {
+     "id": "DU/2017/1566",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "DU/2001/627",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "DU/1991/335",
+     "date": "2026-12-22"
+    }
+   ]
+  },
+  "textHTML": false,
+  "textPDF": true,
+  "texts": [
+   {
+    "fileName": "D20261632.pdf",
+    "type": "O"
+   },
+   {
+    "fileName": "D20261632.pdf",
+    "type": "I"
+   },
+   {
+    "fileName": "D20261632L.pdf",
+    "type": "T"
+   }
+  ]
+ }
+}
