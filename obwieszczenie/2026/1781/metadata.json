@@ -1,0 +1,77 @@
+{
+ "record_type": "act-metadata",
+ "jurisdiction": "PL",
+ "source": "https://eli.gov.pl/api/acts/DU/2026/1781",
+ "source_sha256": "4679745972976f67f6a2293f26fff5812a8d6a046555f5cff349385c8d007feb",
+ "in_force": "2026-12-29",
+ "in_force_basis": "promulgation day of the official ELI metadata (the API gives no entry-into-force day for this act)",
+ "text_status": "metadata only: unified-text announcement (its text is the consolidated act); the official text is linked (links), not transcribed here yet",
+ "links": {
+  "metadata": "https://eli.gov.pl/api/acts/DU/2026/1781",
+  "pdf-O": "https://eli.gov.pl/api/acts/DU/2026/1781/text/O/D20261781.pdf",
+  "pdf-I": "https://eli.gov.pl/api/acts/DU/2026/1781/text/I/D20261781.pdf",
+  "pdf-T": "https://eli.gov.pl/api/acts/DU/2026/1781/text/T/D20261781L.pdf"
+ },
+ "metadata": {
+  "ELI": "DU/2026/1781",
+  "publisher": "DU",
+  "year": 2026,
+  "volume": 0,
+  "pos": 1781,
+  "address": "WDU20260001781",
+  "displayAddress": "Dz.U. 2026 poz. 1781",
+  "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 4 grudnia 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o Policji",
+  "type": "Obwieszczenie",
+  "status": "obowiązujący",
+  "inForce": "IN_FORCE",
+  "announcementDate": "2026-12-04",
+  "promulgation": "2026-12-29",
+  "changeDate": "2026-12-30T12:28:49",
+  "releasedBy": [
+   "MARSZAŁEK SEJMU"
+  ],
+  "authorizedBody": [],
+  "obligated": [],
+  "previousTitle": [],
+  "keywords": [],
+  "keywordsNames": [
+   "Policja"
+  ],
+  "directives": [],
+  "prints": [],
+  "references": {
+   "Podstawa prawna": [
+    {
+     "id": "DU/2000/718"
+    }
+   ],
+   "Podstawa prawna z art.": [
+    {
+     "id": "DU/2000/718",
+     "art": "art. 16 ust. 1"
+    }
+   ],
+   "Tekst jednolity dla aktu": [
+    {
+     "id": "DU/1990/179"
+    }
+   ]
+  },
+  "textHTML": false,
+  "textPDF": true,
+  "texts": [
+   {
+    "fileName": "D20261781.pdf",
+    "type": "O"
+   },
+   {
+    "fileName": "D20261781.pdf",
+    "type": "I"
+   },
+   {
+    "fileName": "D20261781L.pdf",
+    "type": "T"
+   }
+  ]
+ }
+}
