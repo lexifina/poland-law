@@ -2,12 +2,14 @@
  "record_type": "act-metadata",
  "jurisdiction": "PL",
  "source": "https://eli.gov.pl/api/acts/DU/2026/1810",
- "source_sha256": "c07c8c743b57c0bc0620d022bc5405a1231584d0386f1c6a1bd3750498329537",
+ "source_sha256": "63bd838c06a4c33513718d726ceba35b633e47ae9e30055edb4bc94b9c95d7a6",
  "in_force": "2026-12-31",
  "in_force_basis": "entryIntoForce of the official ELI metadata (dzień wejścia w życie)",
  "text_status": "metadata only: text only as PDF; the official text is linked (links), not transcribed here yet",
  "links": {
-  "metadata": "https://eli.gov.pl/api/acts/DU/2026/1810"
+  "metadata": "https://eli.gov.pl/api/acts/DU/2026/1810",
+  "pdf-O": "https://eli.gov.pl/api/acts/DU/2026/1810/text/O/D20261810.pdf",
+  "pdf-I": "https://eli.gov.pl/api/acts/DU/2026/1810/text/I/D20261810.pdf"
  },
  "metadata": {
   "ELI": "DU/2026/1810",
@@ -24,7 +26,7 @@
   "announcementDate": "2026-12-22",
   "promulgation": "2026-12-30",
   "entryIntoForce": "2026-12-31",
-  "changeDate": "2026-12-31T09:34:08",
+  "changeDate": "2026-12-31T11:00:40",
   "releasedBy": [
    "RADA MINISTRÓW"
   ],
@@ -55,7 +57,16 @@
    ]
   },
   "textHTML": false,
-  "textPDF": false,
-  "texts": []
+  "textPDF": true,
+  "texts": [
+   {
+    "fileName": "D20261810.pdf",
+    "type": "O"
+   },
+   {
+    "fileName": "D20261810.pdf",
+    "type": "I"
+   }
+  ]
  }
 }
