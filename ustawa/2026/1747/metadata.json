@@ -1,0 +1,79 @@
+{
+ "record_type": "act-metadata",
+ "jurisdiction": "PL",
+ "source": "https://eli.gov.pl/api/acts/DU/2026/1747",
+ "source_sha256": "81817efaf32adf25d12c4704c33049cddb51a1da24f59626391c787905d6d0bd",
+ "in_force": "2027-01-01",
+ "in_force_basis": "entryIntoForce of the official ELI metadata (dzień wejścia w życie)",
+ "text_status": "metadata only: text only as PDF; the official text is linked (links), not transcribed here yet",
+ "links": {
+  "metadata": "https://eli.gov.pl/api/acts/DU/2026/1747",
+  "pdf-O": "https://eli.gov.pl/api/acts/DU/2026/1747/text/O/D20261747.pdf",
+  "pdf-I": "https://eli.gov.pl/api/acts/DU/2026/1747/text/I/D20261747.pdf",
+  "pdf-T": "https://eli.gov.pl/api/acts/DU/2026/1747/text/T/D20261747L.pdf"
+ },
+ "metadata": {
+  "ELI": "DU/2026/1747",
+  "publisher": "DU",
+  "year": 2026,
+  "volume": 0,
+  "pos": 1747,
+  "address": "WDU20260001747",
+  "displayAddress": "Dz.U. 2026 poz. 1747",
+  "title": "Ustawa z dnia 6 listopada 2026 r. o szczególnych rozwiązaniach służących realizacji ustawy budżetowej na rok 2027",
+  "type": "Ustawa",
+  "status": "obowiązujący",
+  "inForce": "IN_FORCE",
+  "announcementDate": "2026-11-06",
+  "promulgation": "2026-12-18",
+  "entryIntoForce": "2027-01-01",
+  "changeDate": "2026-12-23T10:47:49",
+  "releasedBy": [
+   "SEJM"
+  ],
+  "authorizedBody": [],
+  "obligated": [],
+  "previousTitle": [],
+  "keywords": [
+   "budżet",
+   "broń, amunicja i materiały wybuchowe",
+   "budżetowe prawo"
+  ],
+  "keywordsNames": [],
+  "directives": [],
+  "prints": [
+   {
+    "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3154",
+    "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/3154",
+    "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/3154",
+    "number": "3154",
+    "term": 10
+   }
+  ],
+  "comments": "art. 8 wchodzi w życie z dniem 31 grudnia 2026 r.",
+  "references": {
+   "Akty zmienione": [
+    {
+     "id": "DU/2024/1826",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  "textHTML": false,
+  "textPDF": true,
+  "texts": [
+   {
+    "fileName": "D20261747.pdf",
+    "type": "O"
+   },
+   {
+    "fileName": "D20261747.pdf",
+    "type": "I"
+   },
+   {
+    "fileName": "D20261747L.pdf",
+    "type": "T"
+   }
+  ]
+ }
+}
