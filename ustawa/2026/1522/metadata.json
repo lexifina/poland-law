@@ -1,0 +1,87 @@
+{
+ "record_type": "act-metadata",
+ "jurisdiction": "PL",
+ "source": "https://eli.gov.pl/api/acts/DU/2026/1522",
+ "source_sha256": "7e3c214ecf7f9ae8317a3adedbe75efa4c0efb4f4062bfac763cbc6e39cd2810",
+ "in_force": "2027-01-01",
+ "in_force_basis": "entryIntoForce of the official ELI metadata (dzień wejścia w życie)",
+ "text_status": "metadata only: text only as PDF; the official text is linked (links), not transcribed here yet",
+ "links": {
+  "metadata": "https://eli.gov.pl/api/acts/DU/2026/1522",
+  "pdf-O": "https://eli.gov.pl/api/acts/DU/2026/1522/text/O/D20261522.pdf",
+  "pdf-I": "https://eli.gov.pl/api/acts/DU/2026/1522/text/I/D20261522.pdf",
+  "pdf-T": "https://eli.gov.pl/api/acts/DU/2026/1522/text/T/D20261522L.pdf"
+ },
+ "metadata": {
+  "ELI": "DU/2026/1522",
+  "publisher": "DU",
+  "year": 2026,
+  "volume": 0,
+  "pos": 1522,
+  "address": "WDU20260001522",
+  "displayAddress": "Dz.U. 2026 poz. 1522",
+  "title": "Ustawa z dnia 22 października 2026 r. o zmianie ustawy o finansowym wspieraniu produkcji audiowizualnej oraz niektórych innych ustaw",
+  "type": "Ustawa",
+  "status": "obowiązujący",
+  "inForce": "IN_FORCE",
+  "announcementDate": "2026-10-22",
+  "promulgation": "2026-11-18",
+  "entryIntoForce": "2027-01-01",
+  "changeDate": "2026-11-23T09:05:20",
+  "releasedBy": [
+   "SEJM"
+  ],
+  "authorizedBody": [],
+  "obligated": [],
+  "previousTitle": [],
+  "keywords": [
+   "biblioteki",
+   "kultura i sztuka",
+   "kinematografia",
+   "pomoc finansowa"
+  ],
+  "keywordsNames": [],
+  "directives": [],
+  "prints": [
+   {
+    "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2998",
+    "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/2998",
+    "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/2998",
+    "number": "2998",
+    "term": 10
+   }
+  ],
+  "references": {
+   "Akty zmienione": [
+    {
+     "id": "DU/2019/50",
+     "date": "2027-01-01"
+    },
+    {
+     "id": "DU/2005/1111",
+     "date": "2027-01-01"
+    },
+    {
+     "id": "DU/1996/722",
+     "date": "2027-01-01"
+    }
+   ]
+  },
+  "textHTML": false,
+  "textPDF": true,
+  "texts": [
+   {
+    "fileName": "D20261522.pdf",
+    "type": "O"
+   },
+   {
+    "fileName": "D20261522.pdf",
+    "type": "I"
+   },
+   {
+    "fileName": "D20261522L.pdf",
+    "type": "T"
+   }
+  ]
+ }
+}
