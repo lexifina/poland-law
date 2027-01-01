@@ -1,0 +1,94 @@
+{
+ "record_type": "act-metadata",
+ "jurisdiction": "PL",
+ "source": "https://eli.gov.pl/api/acts/DU/2026/1509",
+ "source_sha256": "8d49782e07b8b96ed4c5327e82c699a104a125e9e8ac887bf336810a9c6cc84b",
+ "in_force": "2027-01-01",
+ "in_force_basis": "entryIntoForce of the official ELI metadata (dzień wejścia w życie)",
+ "text_status": "metadata only: text only as PDF; the official text is linked (links), not transcribed here yet",
+ "links": {
+  "metadata": "https://eli.gov.pl/api/acts/DU/2026/1509",
+  "pdf-O": "https://eli.gov.pl/api/acts/DU/2026/1509/text/O/D20261509.pdf",
+  "pdf-I": "https://eli.gov.pl/api/acts/DU/2026/1509/text/I/D20261509.pdf",
+  "pdf-T": "https://eli.gov.pl/api/acts/DU/2026/1509/text/T/D20261509L.pdf"
+ },
+ "metadata": {
+  "ELI": "DU/2026/1509",
+  "publisher": "DU",
+  "year": 2026,
+  "volume": 0,
+  "pos": 1509,
+  "address": "WDU20260001509",
+  "displayAddress": "Dz.U. 2026 poz. 1509",
+  "title": "Ustawa z dnia 22 października 2026 r. o zmianie ustawy o podatku od towarów i usług oraz niektórych innych ustaw",
+  "type": "Ustawa",
+  "status": "obowiązujący",
+  "inForce": "IN_FORCE",
+  "announcementDate": "2026-10-22",
+  "promulgation": "2026-11-17",
+  "entryIntoForce": "2027-01-01",
+  "changeDate": "2026-11-20T10:27:21",
+  "releasedBy": [
+   "SEJM"
+  ],
+  "authorizedBody": [],
+  "obligated": [],
+  "previousTitle": [],
+  "keywords": [
+   "kodeks karny skarbowy",
+   "podatek od towarów i usług"
+  ],
+  "keywordsNames": [
+   "Krajowa Administracja Skarbowa"
+  ],
+  "directives": [
+   {
+    "address": "32025L0516",
+    "date": "2025-03-11",
+    "title": "Dyrektywa Rady (UE) 2025/516 z dnia 11 marca 2025 r. zmieniająca dyrektywę 2006/112/WE w odniesieniu do przepisów dotyczących VAT w epoce cyfrowej"
+   }
+  ],
+  "prints": [
+   {
+    "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3074",
+    "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/3074",
+    "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/3074",
+    "number": "3074",
+    "term": 10
+   }
+  ],
+  "comments": "1) art. 1 pkt 3 i 8-10 oraz art. 4 wchodzą w życie z dniem 1 lipca 2028 r.;\n2) art. 2, art. 3, art. 6 oraz art. 7 wchodzą w życie z dniem 1 lipca 2029 r.",
+  "references": {
+   "Akty zmienione": [
+    {
+     "id": "DU/2016/1947",
+     "date": "2029-07-01"
+    },
+    {
+     "id": "DU/2004/535",
+     "date": "2027-01-01"
+    },
+    {
+     "id": "DU/1999/930",
+     "date": "2029-07-01"
+    }
+   ]
+  },
+  "textHTML": false,
+  "textPDF": true,
+  "texts": [
+   {
+    "fileName": "D20261509.pdf",
+    "type": "O"
+   },
+   {
+    "fileName": "D20261509.pdf",
+    "type": "I"
+   },
+   {
+    "fileName": "D20261509L.pdf",
+    "type": "T"
+   }
+  ]
+ }
+}
