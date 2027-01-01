@@ -1,0 +1,79 @@
+{
+ "record_type": "act-metadata",
+ "jurisdiction": "PL",
+ "source": "https://eli.gov.pl/api/acts/DU/2026/1156",
+ "source_sha256": "a15ba484ae9ef4e29c8d03ac65e555f635187d8eb27ba3869f83d6171703af8d",
+ "in_force": "2027-01-01",
+ "in_force_basis": "entryIntoForce of the official ELI metadata (dzień wejścia w życie)",
+ "text_status": "metadata only: text only as PDF; the official text is linked (links), not transcribed here yet",
+ "links": {
+  "metadata": "https://eli.gov.pl/api/acts/DU/2026/1156",
+  "pdf-O": "https://eli.gov.pl/api/acts/DU/2026/1156/text/O/D20261156.pdf",
+  "pdf-I": "https://eli.gov.pl/api/acts/DU/2026/1156/text/I/D20261156.pdf",
+  "pdf-T": "https://eli.gov.pl/api/acts/DU/2026/1156/text/T/D20261156L.pdf"
+ },
+ "metadata": {
+  "ELI": "DU/2026/1156",
+  "publisher": "DU",
+  "year": 2026,
+  "volume": 0,
+  "pos": 1156,
+  "address": "WDU20260001156",
+  "displayAddress": "Dz.U. 2026 poz. 1156",
+  "title": "Ustawa z dnia 17 lipca 2026 r. o zmianie ustawy - Prawo wodne",
+  "type": "Ustawa",
+  "status": "akt objęty tekstem jednolitym",
+  "inForce": "IN_FORCE",
+  "announcementDate": "2026-07-17",
+  "promulgation": "2026-09-01",
+  "entryIntoForce": "2027-01-01",
+  "changeDate": "2026-10-26T10:02:14",
+  "releasedBy": [
+   "SEJM"
+  ],
+  "authorizedBody": [],
+  "obligated": [],
+  "previousTitle": [],
+  "keywords": [
+   "ścieki",
+   "wodne prawo",
+   "wody"
+  ],
+  "keywordsNames": [],
+  "directives": [],
+  "prints": [
+   {
+    "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2648",
+    "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/2648",
+    "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/2648",
+    "number": "2648",
+    "term": 10
+   }
+  ],
+  "comments": "art. 1 pkt 16-18 wchodzą w życie z dniem 31 grudnia 2026 r.",
+  "references": {
+   "Akty zmienione": [
+    {
+     "id": "DU/2017/1566",
+     "date": "2027-01-01"
+    }
+   ]
+  },
+  "textHTML": false,
+  "textPDF": true,
+  "texts": [
+   {
+    "fileName": "D20261156.pdf",
+    "type": "O"
+   },
+   {
+    "fileName": "D20261156.pdf",
+    "type": "I"
+   },
+   {
+    "fileName": "D20261156L.pdf",
+    "type": "T"
+   }
+  ]
+ }
+}
