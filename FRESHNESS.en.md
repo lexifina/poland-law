@@ -8,9 +8,9 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Sejm ELI register (Dziennik Ustaw, Monitor Polski) · `poland/national/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-29 06:02 UTC**.
-- Acts held here: 165 168; current at the source: 165 151; changed at the source since the version held here: 17; no longer at the source: 0.
-- Compared with the source in this read: 149 109 of the 165 168 acts held here; the others were not compared in this read (see the check's note).
-- Not published: 207 (the source has not published its text yet: 17, held by a check: 7, in force later: 183); with no reason: 0.
+- The official source last read and every act held here checked against it: **2027-01-01 06:05 UTC**.
+- Acts held here: 165 321; current at the source: 165 304; changed at the source since the version held here: 17; no longer at the source: 0.
+- Compared with the source in this read: 149 244 of the 165 321 acts held here; the others were not compared in this read (see the check's note).
+- Not published: 98 (the source has not published its text yet: 17, held by a check: 7, in force later: 74); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.en.md). For programs: [data/checks/latest.json](data/checks/latest.json).
