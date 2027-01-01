@@ -1,0 +1,100 @@
+{
+ "record_type": "act-metadata",
+ "jurisdiction": "PL",
+ "source": "https://eli.gov.pl/api/acts/DU/2026/1762",
+ "source_sha256": "7279254b0fb3ffd731236a39e0184c5d3b9fea4946244375cf69294f29472e93",
+ "in_force": "2027-01-01",
+ "in_force_basis": "entryIntoForce of the official ELI metadata (dzień wejścia w życie)",
+ "text_status": "metadata only: text only as PDF; the official text is linked (links), not transcribed here yet",
+ "links": {
+  "metadata": "https://eli.gov.pl/api/acts/DU/2026/1762",
+  "pdf-O": "https://eli.gov.pl/api/acts/DU/2026/1762/text/O/D20261762.pdf",
+  "pdf-I": "https://eli.gov.pl/api/acts/DU/2026/1762/text/I/D20261762.pdf",
+  "pdf-T": "https://eli.gov.pl/api/acts/DU/2026/1762/text/T/D20261762L.pdf"
+ },
+ "metadata": {
+  "ELI": "DU/2026/1762",
+  "publisher": "DU",
+  "year": 2026,
+  "volume": 0,
+  "pos": 1762,
+  "address": "WDU20260001762",
+  "displayAddress": "Dz.U. 2026 poz. 1762",
+  "title": "Ustawa z dnia 19 listopada 2026 r. o zmianie ustawy o podatku dochodowym od osób prawnych oraz ustawy o portach i przystaniach morskich",
+  "type": "Ustawa",
+  "status": "obowiązujący",
+  "inForce": "IN_FORCE",
+  "announcementDate": "2026-11-19",
+  "promulgation": "2026-12-22",
+  "entryIntoForce": "2027-01-01",
+  "changeDate": "2026-12-30T09:21:44",
+  "releasedBy": [
+   "SEJM"
+  ],
+  "authorizedBody": [],
+  "obligated": [
+   "MIN. WŁAŚCIWY DS GOSPODARKI MORSKIEJ"
+  ],
+  "previousTitle": [],
+  "keywords": [
+   "podatki",
+   "porty morskie",
+   "podatek dochodowy od osób prawnych"
+  ],
+  "keywordsNames": [],
+  "directives": [
+   {
+    "address": "32014R0651",
+    "date": "2014-06-17",
+    "title": "Rozporządzenie Komisji (UE) nr 651/2014 z dnia 17 czerwca 2014 r. uznające niektóre rodzaje pomocy za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu Tekst mający znaczenie dla EOG"
+   },
+   {
+    "address": "32015R1589",
+    "date": "2015-07-13",
+    "title": "Rozporządzenie Rady (UE) 2015/1589 z dnia 13 lipca 2015 r. ustanawiające szczegółowe zasady stosowania art. 108 Traktatu o funkcjonowaniu Unii Europejskiej (Tekst mający znaczenie dla EOG)"
+   },
+   {
+    "address": "32004R0794",
+    "date": "2004-04-21",
+    "title": "ROZPORZĄDZENIE KOMISJI (WE) NR 794/2004 z dnia 21 kwietnia 2004 r. w sprawie wykonania rozporządzenia Rady (WE) nr 659/1999 ustanawiającego szczegółowe zasady stosowania art. 93 Traktatu WE"
+   }
+  ],
+  "prints": [
+   {
+    "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3138",
+    "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/3138",
+    "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/3138",
+    "number": "3138",
+    "term": 10
+   }
+  ],
+  "references": {
+   "Akty zmienione": [
+    {
+     "id": "DU/1997/44",
+     "date": "2027-01-01"
+    },
+    {
+     "id": "DU/1992/86",
+     "date": "2027-01-01"
+    }
+   ]
+  },
+  "textHTML": false,
+  "textPDF": true,
+  "texts": [
+   {
+    "fileName": "D20261762.pdf",
+    "type": "O"
+   },
+   {
+    "fileName": "D20261762.pdf",
+    "type": "I"
+   },
+   {
+    "fileName": "D20261762L.pdf",
+    "type": "T"
+   }
+  ]
+ }
+}
