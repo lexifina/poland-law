@@ -1,0 +1,82 @@
+{
+ "record_type": "act-metadata",
+ "jurisdiction": "PL",
+ "source": "https://eli.gov.pl/api/acts/DU/2026/1586",
+ "source_sha256": "fba728539a2c74d61204809770da06f2a57cb9c617c327c726a5af315a4519fb",
+ "in_force": "2027-01-01",
+ "in_force_basis": "entryIntoForce of the official ELI metadata (dzień wejścia w życie)",
+ "text_status": "metadata only: text only as PDF; the official text is linked (links), not transcribed here yet",
+ "links": {
+  "metadata": "https://eli.gov.pl/api/acts/DU/2026/1586",
+  "pdf-O": "https://eli.gov.pl/api/acts/DU/2026/1586/text/O/D20261586.pdf",
+  "pdf-I": "https://eli.gov.pl/api/acts/DU/2026/1586/text/I/D20261586.pdf",
+  "pdf-T": "https://eli.gov.pl/api/acts/DU/2026/1586/text/T/D20261586L.pdf"
+ },
+ "metadata": {
+  "ELI": "DU/2026/1586",
+  "publisher": "DU",
+  "year": 2026,
+  "volume": 0,
+  "pos": 1586,
+  "address": "WDU20260001586",
+  "displayAddress": "Dz.U. 2026 poz. 1586",
+  "title": "Ustawa z dnia 5 listopada 2026 r. o zmianie ustawy o podatku dochodowym od osób fizycznych oraz ustawy o podatku dochodowym od osób prawnych",
+  "type": "Ustawa",
+  "status": "obowiązujący",
+  "inForce": "IN_FORCE",
+  "announcementDate": "2026-11-05",
+  "promulgation": "2026-11-30",
+  "entryIntoForce": "2027-01-01",
+  "changeDate": "2026-12-01T12:16:59",
+  "releasedBy": [
+   "SEJM"
+  ],
+  "authorizedBody": [],
+  "obligated": [],
+  "previousTitle": [],
+  "keywords": [
+   "podatki",
+   "podatek dochodowy od osób fizycznych",
+   "podatek dochodowy od osób prawnych"
+  ],
+  "keywordsNames": [],
+  "directives": [],
+  "prints": [
+   {
+    "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3148",
+    "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/3148",
+    "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/3148",
+    "number": "3148",
+    "term": 10
+   }
+  ],
+  "references": {
+   "Akty zmienione": [
+    {
+     "id": "DU/1992/86",
+     "date": "2027-01-01"
+    },
+    {
+     "id": "DU/1991/350",
+     "date": "2027-01-01"
+    }
+   ]
+  },
+  "textHTML": false,
+  "textPDF": true,
+  "texts": [
+   {
+    "fileName": "D20261586.pdf",
+    "type": "O"
+   },
+   {
+    "fileName": "D20261586.pdf",
+    "type": "I"
+   },
+   {
+    "fileName": "D20261586L.pdf",
+    "type": "T"
+   }
+  ]
+ }
+}
