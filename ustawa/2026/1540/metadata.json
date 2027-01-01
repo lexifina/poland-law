@@ -1,0 +1,83 @@
+{
+ "record_type": "act-metadata",
+ "jurisdiction": "PL",
+ "source": "https://eli.gov.pl/api/acts/DU/2026/1540",
+ "source_sha256": "f20f0a2c7a0de257a05ac95f95528600cdd54a742653764bfbe99e17183eed08",
+ "in_force": "2027-01-01",
+ "in_force_basis": "entryIntoForce of the official ELI metadata (dzień wejścia w życie)",
+ "text_status": "metadata only: text only as PDF; the official text is linked (links), not transcribed here yet",
+ "links": {
+  "metadata": "https://eli.gov.pl/api/acts/DU/2026/1540",
+  "pdf-O": "https://eli.gov.pl/api/acts/DU/2026/1540/text/O/D20261540.pdf",
+  "pdf-I": "https://eli.gov.pl/api/acts/DU/2026/1540/text/I/D20261540.pdf",
+  "pdf-T": "https://eli.gov.pl/api/acts/DU/2026/1540/text/T/D20261540L.pdf"
+ },
+ "metadata": {
+  "ELI": "DU/2026/1540",
+  "publisher": "DU",
+  "year": 2026,
+  "volume": 0,
+  "pos": 1540,
+  "address": "WDU20260001540",
+  "displayAddress": "Dz.U. 2026 poz. 1540",
+  "title": "Ustawa z dnia 22 października 2026 r. o zmianie ustawy o podatku akcyzowym oraz ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych",
+  "type": "Ustawa",
+  "status": "obowiązujący",
+  "inForce": "IN_FORCE",
+  "announcementDate": "2026-10-22",
+  "promulgation": "2026-11-23",
+  "entryIntoForce": "2027-01-01",
+  "changeDate": "2026-11-25T13:25:46",
+  "releasedBy": [
+   "SEJM"
+  ],
+  "authorizedBody": [],
+  "obligated": [],
+  "previousTitle": [],
+  "keywords": [
+   "świadczenia lecznicze",
+   "podatki",
+   "opieka zdrowotna",
+   "podatek akcyzowy"
+  ],
+  "keywordsNames": [],
+  "directives": [],
+  "prints": [
+   {
+    "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3136",
+    "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/3136",
+    "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/3136",
+    "number": "3136",
+    "term": 10
+   }
+  ],
+  "references": {
+   "Akty zmienione": [
+    {
+     "id": "DU/2009/11",
+     "date": "2027-01-01"
+    },
+    {
+     "id": "DU/2004/2135",
+     "date": "2027-01-01"
+    }
+   ]
+  },
+  "textHTML": false,
+  "textPDF": true,
+  "texts": [
+   {
+    "fileName": "D20261540.pdf",
+    "type": "O"
+   },
+   {
+    "fileName": "D20261540.pdf",
+    "type": "I"
+   },
+   {
+    "fileName": "D20261540L.pdf",
+    "type": "T"
+   }
+  ]
+ }
+}
