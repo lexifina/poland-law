@@ -1,0 +1,76 @@
+{
+ "record_type": "act-metadata",
+ "jurisdiction": "PL",
+ "source": "https://eli.gov.pl/api/acts/DU/2026/1744",
+ "source_sha256": "c1b33084c009da6988f6ef45dd35404b03979da6f19686edaaea21b3883ba811",
+ "in_force": "2027-01-01",
+ "in_force_basis": "entryIntoForce of the official ELI metadata (dzień wejścia w życie)",
+ "text_status": "metadata only: text only as PDF; the official text is linked (links), not transcribed here yet",
+ "links": {
+  "metadata": "https://eli.gov.pl/api/acts/DU/2026/1744",
+  "pdf-O": "https://eli.gov.pl/api/acts/DU/2026/1744/text/O/D20261744.pdf",
+  "pdf-I": "https://eli.gov.pl/api/acts/DU/2026/1744/text/I/D20261744.pdf",
+  "pdf-T": "https://eli.gov.pl/api/acts/DU/2026/1744/text/T/D20261744L.pdf"
+ },
+ "metadata": {
+  "ELI": "DU/2026/1744",
+  "publisher": "DU",
+  "year": 2026,
+  "volume": 0,
+  "pos": 1744,
+  "address": "WDU20260001744",
+  "displayAddress": "Dz.U. 2026 poz. 1744",
+  "title": "Ustawa z dnia 6 listopada 2026 r. o zmianie ustawy - Karta Nauczyciela",
+  "type": "Ustawa",
+  "status": "obowiązujący",
+  "inForce": "IN_FORCE",
+  "announcementDate": "2026-11-06",
+  "promulgation": "2026-12-18",
+  "entryIntoForce": "2027-01-01",
+  "changeDate": "2026-12-23T10:52:57",
+  "releasedBy": [
+   "SEJM"
+  ],
+  "authorizedBody": [],
+  "obligated": [],
+  "previousTitle": [],
+  "keywords": [],
+  "keywordsNames": [
+   "Karta Nauczyciela"
+  ],
+  "directives": [],
+  "prints": [
+   {
+    "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3263",
+    "linkPrintAPI": "https://api.sejm.gov.pl/sejm/term10/prints/3263",
+    "linkProcessAPI": "https://api.sejm.gov.pl/sejm/term10/processes/3263",
+    "number": "3263",
+    "term": 10
+   }
+  ],
+  "references": {
+   "Akty zmienione": [
+    {
+     "id": "DU/1982/19",
+     "date": "2027-01-01"
+    }
+   ]
+  },
+  "textHTML": false,
+  "textPDF": true,
+  "texts": [
+   {
+    "fileName": "D20261744.pdf",
+    "type": "O"
+   },
+   {
+    "fileName": "D20261744.pdf",
+    "type": "I"
+   },
+   {
+    "fileName": "D20261744L.pdf",
+    "type": "T"
+   }
+  ]
+ }
+}
